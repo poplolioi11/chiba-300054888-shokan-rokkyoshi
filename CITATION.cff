@@ -1,0 +1,49 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Please cite this version of the dataset.",
+  "type": "dataset",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914",
+      "website": "https://github.com/poplolioi11"
+    }
+  ],
+  "title": "《傷寒六經志》（加藤仲實撰，寬政十年，千葉大學附屬圖書館亥鼻分館，國書 300054888） / Shōkan rokkyōshi — The Six Channels of Cold Damage in Edo Japan (1798)",
+  "url": "https://github.com/poplolioi11/chiba-300054888-shokan-rokkyoshi/releases/tag/v0.1.0",
+  "version": "0.1.0",
+  "date-released": "2026-12-26",
+  "keywords": [
+    "醫學史",
+    "History of medicine",
+    "日本醫學史",
+    "History of Japanese medicine",
+    "漢方醫學",
+    "Kampo medicine",
+    "東亞醫學",
+    "East Asian medicine",
+    "傷寒論",
+    "Shanghan lun",
+    "六經辨證",
+    "Six-channel pattern identification",
+    "疾病分類",
+    "Disease classification",
+    "脈診",
+    "Pulse diagnosis",
+    "方劑史",
+    "History of medical prescriptions",
+    "醫學教育",
+    "Medical education",
+    "江戶時代",
+    "Edo period",
+    "漢文",
+    "Literary Chinese",
+    "日本古籍",
+    "Japanese rare books",
+    "數位人文",
+    "Digital humanities"
+  ],
+  "repository-code": "https://github.com/poplolioi11/chiba-300054888-shokan-rokkyoshi",
+  "license": "CC-BY-4.0"
+}
