@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader><fileDesc><titleStmt><title>《傷寒六經志》（加藤仲實撰，寬政十年，千葉大學附屬圖書館亥鼻分館，國書 300054888） / Shōkan rokkyōshi — The Six Channels of Cold Damage in Edo Japan (1798)</title><editor>Chen-Yu Chu</editor></titleStmt><publicationStmt><publisher>GitHub</publisher><idno type="URL">https://github.com/poplolioi11/chiba-300054888-shokan-rokkyoshi/releases/tag/v0.1.0</idno><availability><p>Editorial material CC BY 4.0. See LICENSE.md.</p></availability></publicationStmt><sourceDesc><p>「傷寒六経志」（千葉大学附属図書館所蔵・提供）を翻刻・編集。 <ref target="https://kokusho.nijl.ac.jp/biblio/300054888">72766</ref></p></sourceDesc></fileDesc><encodingDesc><editorialDecl><p>逐欄本以〔 〕標小字，閱讀本改用（ ）。保留本文漢字、異體字、框題、標點、整欄註、雙行夾註、單列小字與注量。｜隔開雙行的右列與左列。〖 〗表暫讀，□ 表未辨。 Each ab corresponds to one vertical column. Paired notes preserve the right subcolumn followed by the left. Small type is encoded with hi, uncertainty with unclear.</p></editorialDecl></encodingDesc></teiHeader><text><body><div><head>傷寒六經志</head><pb n="001" facs="https://kokusho.nijl.ac.jp/biblio/300054888/canvas/0"/>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader><fileDesc><titleStmt><title>《傷寒六經志》（加藤仲實撰，寬政十年，千葉大學附屬圖書館亥鼻分館，國書 300054888） / Shōkan rokkyōshi — The Six Channels of Cold Damage in Edo Japan (1798)</title><editor>Chen-Yu Chu</editor></titleStmt><publicationStmt><publisher>GitHub</publisher><idno type="URL">https://github.com/poplolioi11/chiba-300054888-shokan-rokkyoshi/releases/tag/v0.2.0</idno><availability><p>Editorial material CC BY 4.0. See LICENSE.md.</p></availability></publicationStmt><sourceDesc><p>「傷寒六経志」（千葉大学附属図書館所蔵・提供）を翻刻・編集。 <ref target="https://kokusho.nijl.ac.jp/biblio/300054888">72766</ref></p></sourceDesc></fileDesc><encodingDesc><editorialDecl><p>逐欄本以〔 〕標小字，閱讀本改用（ ）。保留本文漢字、異體字、框題、標點、整欄註、雙行夾註、單列小字與注量。｜隔開雙行的右列與左列。〖 〗表暫讀，□ 表未辨。 Each ab corresponds to one vertical column. Paired notes preserve the right subcolumn followed by the left. Small type is encoded with hi, uncertainty with unclear.</p></editorialDecl></encodingDesc></teiHeader><text><body><div><head>傷寒六經志</head><pb n="001" facs="https://kokusho.nijl.ac.jp/biblio/300054888/canvas/0"/>
 <pb n="002" facs="https://kokusho.nijl.ac.jp/biblio/300054888/canvas/1"/>
 <pb n="003" facs="https://kokusho.nijl.ac.jp/biblio/300054888/canvas/2"/>
 <ab xml:id="c003L01" type="label" n="L01">傷寒六經志序</ab>
@@ -7,15 +7,15 @@
 <ab xml:id="c003L03" type="column" n="L03">之所由闡也而其道之被萬世</ab>
 <ab xml:id="c003L04" type="column" n="L04">也自赤縣神州以迄環海之表</ab>
 <ab xml:id="c003L05" type="column" n="L05">數千百歳民到于今受其賜熙</ab>
-<ab xml:id="c003L06" type="column" n="L06">熙焉優游壽域帝之力哉而巫</ab>
-<ab xml:id="c003L07" type="column" n="L07">咸長桑盧扁已還為衆湖忠呂</ab>
+<ab xml:id="c003L06" type="column" n="L06">熙焉優<unclear>躊</unclear>壽域帝之力哉而巫</ab>
+<ab xml:id="c003L07" type="column" n="L07">咸長桑盧扁已還為<unclear>衆湖忠呂</unclear></ab>
 <ab xml:id="c003L08" type="column" n="L08">者皆有救蒼生之能俱載史籍</ab>
 <ab xml:id="c003L09" type="column" n="L09">矣當東漢之時南陽有張仲景</ab>
 <ab xml:id="c003L10" type="column" n="L10">者出發感激於親族之間忽然</ab>
 <ab xml:id="c003L11" type="column" n="L11">有論著焉惜哉其書罹叔和撰</ab>
 <ab xml:id="c003L12" type="column" n="L12">次之失竟致玉石磊砢謂非再</ab>
 <pb n="004" facs="https://kokusho.nijl.ac.jp/biblio/300054888/canvas/3"/>
-<ab xml:id="c004R01" type="column" n="R01">經沙汰曷別真偽耶予講學之</ab>
+<ab xml:id="c004R01" type="column" n="R01">經沙汰曷別眞偽耶予講學之</ab>
 <ab xml:id="c004R02" type="column" n="R02">暇私有説焉此書唯槩括其<unclear>證</unclear></ab>
 <ab xml:id="c004R03" type="column" n="R03">治以授從游之士非敢當大方</ab>
 <ab xml:id="c004R04" type="column" n="R04">之觀</ab>
@@ -25,7 +25,7 @@
 <ab xml:id="c004L01" type="label" n="L01">例言</ab>
 <ab xml:id="c004L02" type="column" n="L02">一　古方曰一兩者即今之十分</ab>
 <ab xml:id="c004L03" type="column" n="L03">也李瀕湖曰古今異制古之</ab>
-<ab xml:id="c004L04" type="column" n="L04">一兩今用一錢爾也可以為</ab>
+<ab xml:id="c004L04" type="column" n="L04">一兩今用一錢<unclear>可</unclear>也可以為</ab>
 <ab xml:id="c004L05" type="column" n="L05">徴矣</ab>
 <ab xml:id="c004L06" type="column" n="L06">一　古方曰一升者即今之一合</ab>
 <ab xml:id="c004L07" type="column" n="L07">也稱黄耳杯或大白盞者與</ab>
@@ -61,7 +61,7 @@
 <ab xml:id="c005L12" type="column" n="L12">不相渉且製方不正恐非長</ab>
 <pb n="006" facs="https://kokusho.nijl.ac.jp/biblio/300054888/canvas/5"/>
 <ab xml:id="c006R01" type="column" n="R01">沙氏之方也故缺之説見醫</ab>
-<ab xml:id="c006R02" type="column" n="R02">籍垂統</ab>
+<ab xml:id="c006R02" type="column" n="R02">籍<unclear>垂統</unclear></ab>
 <ab xml:id="c006R03" type="label" n="R03">例言終</ab>
 <ab xml:id="c006L01" type="label" n="L01">傷寒六經志</ab>
 <ab xml:id="c006L02" type="column" n="L02">東都　猶龍加藤仲實撰</ab>
@@ -71,7 +71,7 @@
 <ab xml:id="c006L06" type="column" n="L06">證　頭項強痛發熱汗出惡風</ab>
 <ab xml:id="c006L07" type="column" n="L07">脉　浮緩</ab>
 <ab xml:id="c006L08" type="column" n="L08">治　桂枝湯</ab>
-<ab xml:id="c006L09" type="column" n="L09">方　桂枝<hi rend="small">三｜分</hi>勺藥<hi rend="small">三｜分</hi>甘草<hi rend="small">二｜炙</hi><hi rend="small">分</hi>生</ab>
+<ab xml:id="c006L09" type="column" n="L09">方　桂枝<hi rend="small">三｜分</hi>勺藥<hi rend="small">三｜分</hi>甘草<hi rend="small">二分｜炙</hi>生</ab>
 <ab xml:id="c006L10" type="column" n="L10">薑<hi rend="small">三｜分</hi>大棗<hi rend="small">四｜分</hi></ab>
 <pb n="007" facs="https://kokusho.nijl.ac.jp/biblio/300054888/canvas/6"/>
 <ab xml:id="c007R01" type="column" n="R01">右五味以水二合微火煎取</ab>
@@ -83,8 +83,8 @@
 <ab xml:id="c007R07" type="column" n="R07">體痛嘔逆無汗而喘者</ab>
 <ab xml:id="c007R08" type="column" n="R08">脉　浮緊</ab>
 <ab xml:id="c007R09" type="column" n="R09">治　麻黄湯</ab>
-<ab xml:id="c007R10" type="column" n="R10">方　麻黄<hi rend="small">三｜分</hi>桂枝<hi rend="small">二｜分</hi>甘草<hi rend="small">一｜炙</hi><hi rend="small">分</hi>杏</ab>
-<ab xml:id="c007R11" type="column" n="R11">仁<hi rend="small">二｜分</hi>生薑<hi rend="small">二｜分</hi>大棗<hi rend="small">三｜分</hi></ab>
+<ab xml:id="c007R10" type="column" n="R10">方　麻黄<hi rend="small">三｜分</hi>桂枝<hi rend="small">二｜分</hi>甘草<hi rend="small">一分｜炙</hi>杏</ab>
+<ab xml:id="c007R11" type="column" n="R11">仁<hi rend="small">三｜分</hi>生薑<hi rend="small">三｜分</hi>大棗<hi rend="small">三｜分</hi></ab>
 <ab xml:id="c007R12" type="column" n="R12">右六味以水二合五勺先煎</ab>
 <ab xml:id="c007L01" type="column" n="L01">麻黄減五勺去上沫内諸藥</ab>
 <ab xml:id="c007L02" type="column" n="L02">煎取一合温服</ab>
@@ -106,7 +106,7 @@
 <ab xml:id="c008R05" type="column" n="R05">則吐者</ab>
 <ab xml:id="c008R06" type="column" n="R06">脉　浮數</ab>
 <ab xml:id="c008R07" type="column" n="R07">治　五苓散</ab>
-<ab xml:id="c008R08" type="column" n="R08">方　猪苓　澤瀉　白术　茯苓</ab>
+<ab xml:id="c008R08" type="column" n="R08">方　猪苓　澤泻　白术　茯苓</ab>
 <ab xml:id="c008R09" type="column" n="R09">桂枝<hi rend="small">各等｜分</hi></ab>
 <ab xml:id="c008R10" type="column" n="R10">右五味擣為散以白飲和服</ab>
 <ab xml:id="c008R11" type="column" n="R11">方寸匕日三服多飲煖水汗</ab>
@@ -120,7 +120,7 @@
 <ab xml:id="c008L07" type="column" n="L07"><hi rend="small">六｜分</hi></ab>
 <ab xml:id="c008L08" type="column" n="L08">右四味以水一合煎取五勺</ab>
 <ab xml:id="c008L09" type="column" n="L09">温服</ab>
-<ab xml:id="c008L10" type="column" n="L10">按此方亦滲解兼施之劑</ab>
+<ab xml:id="c008L10" type="column" n="L10">○按此方亦滲解兼施之劑</ab>
 <ab xml:id="c008L11" type="column" n="L11">而表邪多水飲少者宜主之</ab>
 <ab xml:id="c008L12" type="column" n="L12">因　太陽病不解熱結膀胱而連</ab>
 <pb n="009" facs="https://kokusho.nijl.ac.jp/biblio/300054888/canvas/8"/>
@@ -130,10 +130,10 @@
 <ab xml:id="c009R04" type="column" n="R04">脉　<hi rend="small">本條缺脉當從｜抵當湯脉例</hi></ab>
 <ab xml:id="c009R05" type="column" n="R05">治　桃核承氣湯</ab>
 <ab xml:id="c009R06" type="column" n="R06">方　桃仁<hi rend="small">四｜分</hi>大黄<hi rend="small">四｜分</hi>桂枝<hi rend="small">二｜分</hi>甘草</ab>
-<ab xml:id="c009R07" type="column" n="R07"><hi rend="small">二｜炙</hi><hi rend="small">分</hi>芒消<hi rend="small">二｜分</hi></ab>
+<ab xml:id="c009R07" type="column" n="R07"><hi rend="small">二分｜炙</hi>芒消<hi rend="small">二｜分</hi></ab>
 <ab xml:id="c009R08" type="column" n="R08">右五味以水二合煎取一合</ab>
 <ab xml:id="c009R09" type="column" n="R09">内芒消温服</ab>
-<ab xml:id="c009R10" type="column" n="R10">按此方攻下血分之劑而</ab>
+<ab xml:id="c009R10" type="column" n="R10">○按此方攻下血分之劑而</ab>
 <ab xml:id="c009R11" type="column" n="R11">邪傷營犯本者宜用之</ab>
 <ab xml:id="c009R12" type="column" n="R12">因　太陽隨經瘀熱在裏而為畜</ab>
 <ab xml:id="c009L01" type="column" n="L01">血</ab>
@@ -146,7 +146,7 @@
 <ab xml:id="c009L08" type="column" n="L08">右四味以水一合五勺煎取</ab>
 <ab xml:id="c009L09" type="column" n="L09">一合温服</ab>
 <ab xml:id="c009L10" type="column" n="L10">○按此方破血之劑而下焦</ab>
-<ab xml:id="c009L11" type="column" n="L11">畜血者宜用之○抵當丸此</ab>
+<ab xml:id="c009L11" type="column" n="L11">蓄血者宜用之○抵當丸比</ab>
 <ab xml:id="c009L12" type="column" n="L12">之湯水蛭虻蟲各減十箇加</ab>
 <pb n="010" facs="https://kokusho.nijl.ac.jp/biblio/300054888/canvas/9"/>
 <ab xml:id="c010R01" type="column" n="R01">桃仁五箇按湯丸之別急則</ab>
@@ -157,7 +157,7 @@
 <ab xml:id="c010R06" type="column" n="R06">證　心動悸</ab>
 <ab xml:id="c010R07" type="column" n="R07">脉　結代</ab>
 <ab xml:id="c010R08" type="column" n="R08">治　炙甘草湯</ab>
-<ab xml:id="c010R09" type="column" n="R09">方　甘草<hi rend="small">二｜炙</hi><hi rend="small">分</hi>生薑<hi rend="small">一分｜五厘</hi>人參<hi rend="small">一｜分</hi></ab>
+<ab xml:id="c010R09" type="column" n="R09">方　甘草<hi rend="small">二分｜炙</hi>生薑<hi rend="small">一分｜五厘</hi>人參<hi rend="small">一｜分</hi></ab>
 <ab xml:id="c010R10" type="column" n="R10">生地黄<hi rend="small">五｜分</hi>桂枝<hi rend="small">一分｜五厘</hi>皮膠<hi rend="small">一｜分</hi></ab>
 <ab xml:id="c010R11" type="column" n="R11">麥門冬<hi rend="small">四｜分</hi>麻仁<hi rend="small">三分｜五厘</hi>大棗<hi rend="small">三｜分</hi></ab>
 <ab xml:id="c010R12" type="column" n="R12"><hi rend="small">五｜厘</hi></ab>
@@ -169,12 +169,12 @@
 <ab xml:id="c010L06" type="column" n="L06">表裏第四</ab>
 <ab xml:id="c010L07" type="column" n="L07">因　表邪兼内熱</ab>
 <ab xml:id="c010L08" type="column" n="L08">證　發熱惡寒身疼痛不汗出或</ab>
-<ab xml:id="c010L09" type="column" n="L09">身不疼但重乍有輕時而煩<hi rend="small">躁<gap reason="illegible"/></hi></ab>
-<ab xml:id="c010L10" type="column" n="L10">躁無少陰證者<hi rend="small">小青竜下赤字略</hi></ab>
+<ab xml:id="c010L09" type="column" n="L09">身不疼但重乍有輕時而煩<hi rend="small"><unclear>憊</unclear><unclear>同</unclear></hi></ab>
+<ab xml:id="c010L10" type="column" n="L10">躁無少陰證者<hi rend="small"><unclear>小陰者</unclear><unclear>下</unclear><unclear>亦有</unclear></hi></ab>
 <ab xml:id="c010L11" type="column" n="L11">脉　浮緊或浮緩</ab>
 <ab xml:id="c010L12" type="column" n="L12">治　大青龍湯</ab>
 <pb n="011" facs="https://kokusho.nijl.ac.jp/biblio/300054888/canvas/10"/>
-<ab xml:id="c011R01" type="column" n="R01">方　麻黄<hi rend="small">三｜分</hi>桂枝<hi rend="small">二｜分</hi>甘草<hi rend="small">二｜炙</hi><hi rend="small">分</hi>杏</ab>
+<ab xml:id="c011R01" type="column" n="R01">方　麻黄<hi rend="small">三｜分</hi>桂枝<hi rend="small">二｜分</hi>甘草<hi rend="small">二分｜炙</hi>杏</ab>
 <ab xml:id="c011R02" type="column" n="R02">仁<hi rend="small">二｜分</hi>生薑<hi rend="small">三｜分</hi>大棗<hi rend="small">三｜分</hi>石膏<hi rend="small">一｜錢</hi></ab>
 <ab xml:id="c011R03" type="column" n="R03">右七味以水二合五勺先煎</ab>
 <ab xml:id="c011R04" type="column" n="R04">麻黄減五勺去上沫内諸藥</ab>
@@ -187,8 +187,8 @@
 <ab xml:id="c011R11" type="column" n="R11">脉　<hi rend="small">脉狀屬太陽傷寒</hi></ab>
 <ab xml:id="c011R12" type="column" n="R12">治　小青龍湯</ab>
 <ab xml:id="c011L01" type="column" n="L01">方　麻黄　勺藥　細辛　乾薑</ab>
-<ab xml:id="c011L02" type="column" n="L02">甘草<hi rend="small">炙</hi>桂枝<hi rend="small">各一｜分</hi>五味子</ab>
-<ab xml:id="c011L03" type="column" n="L03">半夏<hi rend="small">各一分｜五厘</hi></ab>
+<ab xml:id="c011L02" type="column" n="L02">甘草<hi rend="small">炙</hi>桂枝<hi rend="small">各三｜分</hi>五味子</ab>
+<ab xml:id="c011L03" type="column" n="L03">半夏<unclear><hi rend="small">各一分｜五厘</hi></unclear></ab>
 <ab xml:id="c011L04" type="column" n="L04">右八味以水二合五勺先煎</ab>
 <ab xml:id="c011L05" type="column" n="L05">麻黄減五勺去上沫内諸藥</ab>
 <ab xml:id="c011L06" type="column" n="L06">煎取一合温服</ab>
@@ -199,9 +199,9 @@
 <ab xml:id="c011L11" type="column" n="L11">脉　<hi rend="small">脉狀屬太陽傷寒</hi></ab>
 <ab xml:id="c011L12" type="column" n="L12">治　麻黄連軺赤小豆湯</ab>
 <pb n="012" facs="https://kokusho.nijl.ac.jp/biblio/300054888/canvas/11"/>
-<ab xml:id="c012R01" type="column" n="R01">方　麻黄<hi rend="small">二｜分</hi>連軺<hi rend="small">二｜分</hi>杏仁<hi rend="small">二｜分</hi>赤小</ab>
+<ab xml:id="c012R01" type="column" n="R01">方　麻黄<hi rend="small">二｜分</hi>連軺<hi rend="small">二｜分</hi>杏仁<hi rend="small">三｜分</hi>赤小</ab>
 <ab xml:id="c012R02" type="column" n="R02">豆<hi rend="small">二｜錢</hi>大棗<hi rend="small">四｜分</hi>生梓白皮<hi rend="small">六｜分</hi>生</ab>
-<ab xml:id="c012R03" type="column" n="R03">薑<hi rend="small">二｜分</hi>甘草<hi rend="small">二｜炙</hi><hi rend="small">分</hi></ab>
+<ab xml:id="c012R03" type="column" n="R03">薑<hi rend="small">二｜分</hi>甘草<hi rend="small">二分｜炙</hi></ab>
 <ab xml:id="c012R04" type="column" n="R04">右八味以水二合五勺先煎</ab>
 <ab xml:id="c012R05" type="column" n="R05">麻黄再沸去上沫内諸藥煎</ab>
 <ab xml:id="c012R06" type="column" n="R06">取一合温服<hi rend="small">金鑑曰無梓皮｜以茵蔯代之</hi></ab>
@@ -236,7 +236,7 @@
 <ab xml:id="c013R10" type="column" n="R10">因　表病兼裏虚</ab>
 <ab xml:id="c013R11" type="column" n="R11">證　太陽傷寒或中風證中加心</ab>
 <ab xml:id="c013R12" type="column" n="R12">中悸而煩或腹裏急痛者</ab>
-<ab xml:id="c013L01" type="column" n="L01">脉　<hi rend="small">寸口濇</hi></ab>
+<ab xml:id="c013L01" type="column" n="L01">脉　<hi rend="small">寸口<unclear>濇</unclear></hi></ab>
 <ab xml:id="c013L02" type="column" n="L02">治　小建中湯</ab>
 <ab xml:id="c013L03" type="column" n="L03">方　<hi rend="small">備太陰篇中</hi></ab>
 <ab xml:id="c013L04" type="column" n="L04">○按此方緩裏急之劑而中</ab>
@@ -254,9 +254,9 @@
 <ab xml:id="c014R03" type="column" n="R03">壞亂第五<hi rend="small">陽明少陽壞亂｜亦宜就此求治</hi></ab>
 <ab xml:id="c014R04" type="column" n="R04">因　太陽病重發汗而復下之後</ab>
 <ab xml:id="c014R05" type="column" n="R05">邪熱挾痰涎而結實胸中</ab>
-<ab xml:id="c014R06" type="column" n="R06">證　短<hi rend="small">イキギレ</hi>氣煩躁心中懊憹<hi rend="small">ムナグルシ</hi>舌上燥</ab>
+<ab xml:id="c014R06" type="column" n="R06">證　短<hi rend="small"><unclear>イキギレ</unclear></hi>氣煩躁心中懊憹<hi rend="small">ムナ<unclear>グ</unclear>ルシ</hi>舌上燥</ab>
 <ab xml:id="c014R07" type="column" n="R07">而渇日晡所少有潮熱從心</ab>
-<ab xml:id="c014R08" type="column" n="R08">下至小腹鞕滿<hi rend="small">結胸莫<gap reason="illegible"/>也</hi>而痛不可近</ab>
+<ab xml:id="c014R08" type="column" n="R08">下至小腹鞕<hi rend="small">結<unclear>痛莫</unclear><unclear>觸</unclear>也</hi>滿而痛不可近</ab>
 <ab xml:id="c014R09" type="column" n="R09">者</ab>
 <ab xml:id="c014R10" type="column" n="R10">脉　沉緊<hi rend="small">有力</hi></ab>
 <ab xml:id="c014R11" type="column" n="R11">治　大陷胸湯</ab>
@@ -266,7 +266,7 @@
 <ab xml:id="c014L03" type="column" n="L03">一兩沸内甘遂末温服</ab>
 <ab xml:id="c014L04" type="column" n="L04">○按此方下飲與熱之劑而</ab>
 <ab xml:id="c014L05" type="column" n="L05">熱實結胸者宜下之</ab>
-<ab xml:id="c014L06" type="column" n="L06">因　同上勢<hi rend="small"><gap reason="illegible"/></hi>連甚於上者</ab>
+<ab xml:id="c014L06" type="column" n="L06">因　同上勢<hi rend="small"><unclear>卯</unclear></hi>連甚於上者</ab>
 <ab xml:id="c014L07" type="column" n="L07">證　同上有項亦強如柔痙狀無</ab>
 <ab xml:id="c014L08" type="column" n="L08">小腹鞕滿痛者</ab>
 <ab xml:id="c014L09" type="column" n="L09">脉　同上</ab>
@@ -285,7 +285,7 @@
 <ab xml:id="c015R09" type="column" n="R09">○程氏曰結胸而緩急之形</ab>
 <ab xml:id="c015R10" type="column" n="R10">既殊則湯丸之製稍異</ab>
 <ab xml:id="c015R11" type="column" n="R11">因　熱飲在心下</ab>
-<ab xml:id="c015R12" type="column" n="R12">證　正<hi rend="small"><gap reason="illegible"/></hi>在心下按之則痛</ab>
+<ab xml:id="c015R12" type="column" n="R12">證　正<hi rend="small"><unclear>小</unclear>面也</hi>在心下按之則痛</ab>
 <ab xml:id="c015L01" type="column" n="L01">脉　浮滑</ab>
 <ab xml:id="c015L02" type="column" n="L02">治　小陷胸湯</ab>
 <ab xml:id="c015L03" type="column" n="L03">方　黄連<hi rend="small">三｜分</hi>半夏<hi rend="small">五｜分</hi>栝樓實<hi rend="small">五｜分</hi></ab>
@@ -304,7 +304,7 @@
 <ab xml:id="c016R03" type="column" n="R03">中杵之以白飲和服強人半</ab>
 <ab xml:id="c016R04" type="column" n="R04">錢匕羸者減之</ab>
 <ab xml:id="c016R05" type="column" n="R05">○按此方攻下淡涎之劑而</ab>
-<ab xml:id="c016R06" type="column" n="R06">寒實結胸者宜用之<hi rend="small">金匱肺癰篇ニ出痰<gap reason="illegible"/><gap reason="illegible"/><gap reason="illegible"/>無熱證有リ桔梗白散</hi></ab>
+<ab xml:id="c016R06" type="column" n="R06">寒實結胸者宜用之<hi rend="small">金匱肺癰篇ニ出<unclear>寒</unclear><gap reason="illegible"/><gap reason="illegible"/><gap reason="illegible"/>無熱證<unclear>有リ</unclear>桔梗白散</hi></ab>
 <ab xml:id="c016R07" type="column" n="R07">因　邪結在胃中</ab>
 <ab xml:id="c016R08" type="column" n="R08">證　如桂枝證不頭項強痛胃中</ab>
 <ab xml:id="c016R09" type="column" n="R09">痞鞕氣上衝喉咽不得息者</ab>
@@ -312,7 +312,7 @@
 <ab xml:id="c016R11" type="column" n="R11">不能食者</ab>
 <ab xml:id="c016R12" type="column" n="R12">脉　寸口微浮或脉乍緊者</ab>
 <ab xml:id="c016L01" type="column" n="L01">治　瓜蒂散</ab>
-<ab xml:id="c016L02" type="column" n="L02">方　瓜蒂<hi rend="small">甜瓜ノ<gap reason="illegible"/></hi><hi rend="small">熬｜黄</hi>赤小豆<hi rend="small">各等｜分</hi></ab>
+<ab xml:id="c016L02" type="column" n="L02">方　瓜蒂<hi rend="small"><unclear>甜瓜ノ</unclear><unclear>コト</unclear></hi><hi rend="small">熬｜黄</hi>赤小豆<hi rend="small">各等｜分</hi></ab>
 <ab xml:id="c016L03" type="column" n="L03">右二味各別擣篩為散已合</ab>
 <ab xml:id="c016L04" type="column" n="L04">治之取一錢匕以香豉一勺</ab>
 <ab xml:id="c016L05" type="column" n="L05">用熱湯一合煎作稀糜去滓</ab>
@@ -335,9 +335,9 @@
 <ab xml:id="c017R09" type="column" n="R09">温服得吐者止後服</ab>
 <ab xml:id="c017R10" type="column" n="R10">○按此方吐虚邪之劑而無</ab>
 <ab xml:id="c017R11" type="column" n="R11">形之邪壅塞上焦者宜用之</ab>
-<ab xml:id="c017R12" type="column" n="R12">○證同上若少氣<hi rend="small"><gap reason="illegible"/>力弱<gap reason="illegible"/></hi>者梔子甘</ab>
+<ab xml:id="c017R12" type="column" n="R12">○證同上若少氣<hi rend="small"><unclear>呼</unclear>吸弱<unclear>者也</unclear></hi>者梔子甘</ab>
 <ab xml:id="c017L01" type="column" n="L01">草豉湯主之</ab>
-<ab xml:id="c017L02" type="column" n="L02">方　梔子<hi rend="small">六｜分</hi>香豉<hi rend="small">七｜分</hi>甘草<hi rend="small">二｜炙</hi><hi rend="small">分</hi></ab>
+<ab xml:id="c017L02" type="column" n="L02">方　梔子<hi rend="small">六｜分</hi>香豉<hi rend="small">七｜分</hi>甘草<hi rend="small">二分｜炙</hi></ab>
 <ab xml:id="c017L03" type="column" n="L03">右三味以水一合五勺先煎</ab>
 <ab xml:id="c017L04" type="column" n="L04">梔子甘草得一合内豉煎取</ab>
 <ab xml:id="c017L05" type="column" n="L05">五勺温服</ab>
@@ -374,7 +374,7 @@
 <ab xml:id="c018L11" type="column" n="L11">脉　<hi rend="small">證兼胃實則脉亦實大</hi></ab>
 <ab xml:id="c018L12" type="column" n="L12">治　梔子厚朴湯</ab>
 <pb n="019" facs="https://kokusho.nijl.ac.jp/biblio/300054888/canvas/18"/>
-<ab xml:id="c019R01" type="column" n="R01">方　梔子<hi rend="small">六｜分</hi>厚朴<hi rend="small">四｜炙</hi><hi rend="small">分</hi>枳實<hi rend="small">二｜炙</hi><hi rend="small">分</hi></ab>
+<ab xml:id="c019R01" type="column" n="R01">方　梔子<hi rend="small">六｜分</hi>厚朴<hi rend="small">四分｜炙</hi>枳實<hi rend="small">二<unclear>分</unclear>｜炙</hi></ab>
 <ab xml:id="c019R02" type="column" n="R02">右三味以水一合煎取七勺</ab>
 <ab xml:id="c019R03" type="column" n="R03">温服</ab>
 <ab xml:id="c019R04" type="column" n="R04">○按此方兩解之劑而邪逼</ab>
@@ -388,7 +388,7 @@
 <ab xml:id="c019R12" type="column" n="R12">方　大黄<hi rend="small">二｜分</hi>黄連　黄芩<hi rend="small">各一分｜○本條</hi></ab>
 <ab xml:id="c019L01" type="column" n="L01"><hi rend="small">缺黄芩從｜金匱補之</hi></ab>
 <ab xml:id="c019L02" type="column" n="L02">右三味以麻沸湯二合漬之</ab>
-<ab xml:id="c019L03" type="column" n="L03">須臾絞去滓分温再服</ab>
+<ab xml:id="c019L03" type="column" n="L03">須更絞去滓分温再服</ab>
 <ab xml:id="c019L04" type="column" n="L04">○按此方降火之劑而熱痞</ab>
 <ab xml:id="c019L05" type="column" n="L05">盛亢者宜用之</ab>
 <ab xml:id="c019L06" type="column" n="L06">因　同上兼元陽虚冷者</ab>
@@ -399,7 +399,7 @@
 <ab xml:id="c019L11" type="column" n="L11">附子<hi rend="small">七分炮別｜煎取汁</hi></ab>
 <ab xml:id="c019L12" type="column" n="L12">右四味切三味以麻沸湯二</ab>
 <pb n="020" facs="https://kokusho.nijl.ac.jp/biblio/300054888/canvas/19"/>
-<ab xml:id="c020R01" type="column" n="R01">合漬之須臾絞去滓内附子</ab>
+<ab xml:id="c020R01" type="column" n="R01">合漬之須更絞去滓内附子</ab>
 <ab xml:id="c020R02" type="column" n="R02">汁分温再服</ab>
 <ab xml:id="c020R03" type="column" n="R03">○按此方助陽降火之劑而</ab>
 <ab xml:id="c020R04" type="column" n="R04">冷熱痞者宜用之</ab>
@@ -413,7 +413,7 @@
 <ab xml:id="c020R12" type="column" n="R12">右七味以水二合煎取一合</ab>
 <ab xml:id="c020L01" type="column" n="L01">二勺温服</ab>
 <ab xml:id="c020L02" type="column" n="L02">○按此方調和之劑而胃寒</ab>
-<ab xml:id="c020L03" type="column" n="L03">胸熱失升降者宜用之</ab>
+<ab xml:id="c020L03" type="column" n="L03">膈熱失升降者宜用之</ab>
 <ab xml:id="c020L04" type="column" n="L04">因　傷寒汗出解之後胃中不和</ab>
 <ab xml:id="c020L05" type="column" n="L05">證　心下痞鞕乾噫食臭脇下有</ab>
 <ab xml:id="c020L06" type="column" n="L06">水氣腹中雷鳴下利者</ab>
@@ -434,7 +434,7 @@
 <ab xml:id="c021R08" type="column" n="R08">煩不得安</ab>
 <ab xml:id="c021R09" type="column" n="R09">脉　<hi rend="small">較桂枝人參湯之證則勢尤｜盛者也脉必沉滑</hi></ab>
 <ab xml:id="c021R10" type="column" n="R10">治　甘草瀉心湯</ab>
-<ab xml:id="c021R11" type="column" n="R11">方　甘草<hi rend="small">四｜炙</hi><hi rend="small">分</hi>黄芩　乾薑<hi rend="small">各三｜分</hi></ab>
+<ab xml:id="c021R11" type="column" n="R11">方　甘草<hi rend="small">四分｜炙</hi>黄芩　乾薑<hi rend="small">各三｜分</hi></ab>
 <ab xml:id="c021R12" type="column" n="R12">半夏<hi rend="small">五｜分</hi>大棗<hi rend="small">四｜分</hi>黄連<hi rend="small">一｜分</hi></ab>
 <ab xml:id="c021L01" type="column" n="L01">右六味以水二合煎取一合</ab>
 <ab xml:id="c021L02" type="column" n="L02">五勺去滓再煎取一合温服</ab>
@@ -456,21 +456,21 @@
 <ab xml:id="c022R05" type="column" n="R05">因　傷寒發汗若吐若下解後</ab>
 <ab xml:id="c022R06" type="column" n="R06">證　心下痞鞕噫氣不除者</ab>
 <ab xml:id="c022R07" type="column" n="R07">脉　<hi rend="small">從證則見微弱或細緊乎</hi></ab>
-<ab xml:id="c022R08" type="column" n="R08">治　旋復花大赭石湯</ab>
+<ab xml:id="c022R08" type="column" n="R08">治　旋復花大<unclear>赭</unclear>石湯</ab>
 <ab xml:id="c022R09" type="column" n="R09">方　旋復花<hi rend="small">三｜分</hi>人參<hi rend="small">二｜分</hi>生薑<hi rend="small">五｜分</hi></ab>
-<ab xml:id="c022R10" type="column" n="R10">代赭石<hi rend="small">沉重之劑</hi><hi rend="small">一｜分</hi>甘草<hi rend="small">三｜炙</hi><hi rend="small">分</hi>半夏<hi rend="small">五｜分</hi></ab>
+<ab xml:id="c022R10" type="column" n="R10">代赭石<hi rend="small">沉重之劑</hi><hi rend="small">一｜分</hi>甘草<hi rend="small">三分｜炙</hi>半夏<hi rend="small">五｜分</hi></ab>
 <ab xml:id="c022R11" type="column" n="R11">大棗<hi rend="small">四｜分</hi></ab>
 <ab xml:id="c022R12" type="column" n="R12">右七味以水二合煎取一合</ab>
 <ab xml:id="c022L01" type="column" n="L01">五勺去滓再煎取一合温服</ab>
 <ab xml:id="c022L02" type="column" n="L02">○按此方沉重之劑而胃中</ab>
 <ab xml:id="c022L03" type="column" n="L03">不和氣上逆者宜用之</ab>
 <ab xml:id="c022L04" type="column" n="L04">因　太陽病外證未除而數下之</ab>
-<ab xml:id="c022L05" type="column" n="L05">遂協熱而利<hi rend="small">因下胃中虚</hi></ab>
+<ab xml:id="c022L05" type="column" n="L05">遂恊熱而利<hi rend="small">因下胃中<unclear>ノ</unclear>虚</hi></ab>
 <ab xml:id="c022L06" type="column" n="L06">證　下利不止心下痞鞕表裏不</ab>
 <ab xml:id="c022L07" type="column" n="L07">解者</ab>
-<ab xml:id="c022L08" type="column" n="L08">脉　<hi rend="small">金鑑曰利下痞鞕裏<unclear>氣</unclear>下虚｜而從寒化其脉必微弱</hi></ab>
+<ab xml:id="c022L08" type="column" n="L08">脉　<hi rend="small">金鑑曰利下痞鞕裏<unclear>因</unclear>下虚｜而從寒化其脉必微弱</hi></ab>
 <ab xml:id="c022L09" type="column" n="L09">治　桂枝人參湯</ab>
-<ab xml:id="c022L10" type="column" n="L10">方　桂枝<hi rend="small">四分｜別切</hi>甘草<hi rend="small">四｜炙</hi><hi rend="small">分</hi>白术<hi rend="small">二｜分</hi></ab>
+<ab xml:id="c022L10" type="column" n="L10">方　桂枝<hi rend="small">四分｜別切</hi>甘草<hi rend="small">四分｜炙</hi>白术<hi rend="small">二｜分</hi></ab>
 <ab xml:id="c022L11" type="column" n="L11">人參<hi rend="small">三｜分</hi>乾薑<hi rend="small">三｜分</hi></ab>
 <ab xml:id="c022L12" type="column" n="L12">右五味以水二合先煎四味</ab>
 <pb n="023" facs="https://kokusho.nijl.ac.jp/biblio/300054888/canvas/22"/>
@@ -493,21 +493,21 @@
 <ab xml:id="c023L05" type="column" n="L05">利汗出小便利則愈</ab>
 <ab xml:id="c023L06" type="column" n="L06">因　下焦滑脱</ab>
 <ab xml:id="c023L07" type="column" n="L07">證　下利不止<hi rend="small">醫以理中與之利｜益甚理中者理中</hi></ab>
-<ab xml:id="c023L08" type="column" n="L08"><hi rend="small">焦此利｜在下焦</hi><hi rend="small">下焦滑脱下利也</hi></ab>
+<ab xml:id="c023L08" type="column" n="L08"><hi rend="small">焦此利｜在下焦</hi><hi rend="small">下焦滑脱下利<unclear>也</unclear></hi></ab>
 <ab xml:id="c023L09" type="column" n="L09">脉　<hi rend="small">證屬滑脱則尺脉見弱濇可｜知矣</hi></ab>
-<ab xml:id="c023L10" type="column" n="L10">治　赤石脂禹餘糧湯</ab>
-<ab xml:id="c023L11" type="column" n="L11">方　赤石脂<hi rend="small">一｜錢</hi><hi rend="small">大一｜荒國</hi>禹餘糧<hi rend="small">一｜錢</hi></ab>
+<ab xml:id="c023L10" type="column" n="L10">治　赤石脂禹餘粮湯</ab>
+<ab xml:id="c023L11" type="column" n="L11">方　赤石脂<hi rend="small">一｜錢</hi>太一<hi rend="small"><unclear>出</unclear><unclear>因</unclear></hi>禹餘粮<hi rend="small">一｜錢</hi></ab>
 <ab xml:id="c023L12" type="column" n="L12">右二味以水一合五勺煎取</ab>
 <pb n="024" facs="https://kokusho.nijl.ac.jp/biblio/300054888/canvas/23"/>
 <ab xml:id="c024R01" type="column" n="R01">五勺温服</ab>
 <ab xml:id="c024R02" type="column" n="R02">○按此方澁固之劑而屬下</ab>
 <ab xml:id="c024R03" type="column" n="R03">焦滑脱下利者宜用之</ab>
 <ab xml:id="c024R04" type="column" n="R04">因　太陽病發汗遂漏不止</ab>
-<ab xml:id="c024R05" type="column" n="R05">證　惡風小便難<hi rend="small">津液乾燥故難</hi>四肢微急難以</ab>
+<ab xml:id="c024R05" type="column" n="R05">證　惡風小便難<hi rend="small">津液<unclear>乾</unclear>燥故難</hi>四肢微急難以</ab>
 <ab xml:id="c024R06" type="column" n="R06">屈伸者</ab>
 <ab xml:id="c024R07" type="column" n="R07">脉　<hi rend="small">微弱而濇也</hi></ab>
 <ab xml:id="c024R08" type="column" n="R08">治　桂枝加附子湯</ab>
-<ab xml:id="c024R09" type="column" n="R09">方　桂枝<hi rend="small">三｜分</hi>勺藥<hi rend="small">三｜分</hi>甘草<hi rend="small">二｜炙</hi><hi rend="small">分</hi></ab>
+<ab xml:id="c024R09" type="column" n="R09">方　桂枝<hi rend="small">三｜分</hi>勺藥<hi rend="small">三｜分</hi>甘草<hi rend="small">二分｜炙</hi></ab>
 <ab xml:id="c024R10" type="column" n="R10">生薑<hi rend="small">三｜分</hi>大棗<hi rend="small">四｜分</hi>附子<hi rend="small">四分｜炮</hi></ab>
 <ab xml:id="c024R11" type="column" n="R11">右六味以水二合煎取一合</ab>
 <ab xml:id="c024R12" type="column" n="R12">温服</ab>
@@ -518,7 +518,7 @@
 <ab xml:id="c024L05" type="column" n="L05">脉　促<hi rend="small">脉經曰促脉來去數時一｜止復來○程應旄曰有陽</hi></ab>
 <ab xml:id="c024L06" type="column" n="L06"><hi rend="small">盛而見促脉亦有陽虚而見｜促脉者當辨之於有力無力</hi></ab>
 <ab xml:id="c024L07" type="column" n="L07">治　桂枝去勺藥湯</ab>
-<ab xml:id="c024L08" type="column" n="L08">方　桂枝<hi rend="small">三｜分</hi>甘草<hi rend="small">二｜炙</hi><hi rend="small">分</hi>生薑<hi rend="small">三｜分</hi></ab>
+<ab xml:id="c024L08" type="column" n="L08">方　桂枝<hi rend="small">三｜分</hi>甘草<hi rend="small">二分｜炙</hi>生薑<hi rend="small">三｜分</hi></ab>
 <ab xml:id="c024L09" type="column" n="L09">大棗<hi rend="small">四｜分</hi></ab>
 <ab xml:id="c024L10" type="column" n="L10">右四味以水二合煎取一合</ab>
 <ab xml:id="c024L11" type="column" n="L11">温服</ab>
@@ -529,7 +529,7 @@
 <ab xml:id="c025R03" type="column" n="R03">酸收引邪内入故也</ab>
 <ab xml:id="c025R04" type="column" n="R04">○若微惡寒者桂枝去勺藥</ab>
 <ab xml:id="c025R05" type="column" n="R05">加附子湯主之</ab>
-<ab xml:id="c025R06" type="column" n="R06">方　桂枝<hi rend="small">三｜分</hi>甘草<hi rend="small">二｜炙</hi><hi rend="small">分</hi>生薑<hi rend="small">三｜分</hi></ab>
+<ab xml:id="c025R06" type="column" n="R06">方　桂枝<hi rend="small">三｜分</hi>甘草<hi rend="small">二分｜炙</hi>生薑<hi rend="small">三｜分</hi></ab>
 <ab xml:id="c025R07" type="column" n="R07">大棗<hi rend="small">四｜分</hi>附子<hi rend="small">四分｜炮</hi></ab>
 <ab xml:id="c025R08" type="column" n="R08">右五味以水二合煎取一合</ab>
 <ab xml:id="c025R09" type="column" n="R09">温服</ab>
@@ -541,9 +541,9 @@
 <ab xml:id="c025L03" type="column" n="L03">脉　<hi rend="small">證素屬太陽傷寒則脉亦見｜浮緊可知已</hi></ab>
 <ab xml:id="c025L04" type="column" n="L04">治　桂枝去勺藥加茯苓白术湯</ab>
 <ab xml:id="c025L05" type="column" n="L05"><hi rend="small">原本去桂金鑑作去勺藥為｜是今從之</hi></ab>
-<ab xml:id="c025L06" type="column" n="L06">方　桂枝<hi rend="small">三｜分</hi>甘草<hi rend="small">二｜炙</hi><hi rend="small">分</hi>生薑<hi rend="small">三｜分</hi></ab>
+<ab xml:id="c025L06" type="column" n="L06">方　桂枝<hi rend="small">三｜分</hi>甘草<hi rend="small">二分｜炙</hi>生薑<hi rend="small">三｜分</hi></ab>
 <ab xml:id="c025L07" type="column" n="L07">大棗<hi rend="small">四｜分</hi>白术<hi rend="small">三｜分</hi>茯苓<hi rend="small">三｜分</hi></ab>
-<ab xml:id="c025L08" type="column" n="L08">右六味以水二合五<unclear>勺</unclear>煎取</ab>
+<ab xml:id="c025L08" type="column" n="L08">右六味以水二合五勺煎取</ab>
 <ab xml:id="c025L09" type="column" n="L09">一合温服</ab>
 <ab xml:id="c025L10" type="column" n="L10">○按此方發散利水兼行之</ab>
 <ab xml:id="c025L11" type="column" n="L11">劑而汗下後表不解而心下</ab>
@@ -556,7 +556,7 @@
 <ab xml:id="c026R05" type="column" n="R05">者</ab>
 <ab xml:id="c026R06" type="column" n="R06">脉　<hi rend="small">寸口虚大或微細而無力者｜也</hi></ab>
 <ab xml:id="c026R07" type="column" n="R07">治　桂枝甘草湯</ab>
-<ab xml:id="c026R08" type="column" n="R08">方　桂枝<hi rend="small">八｜分</hi>甘草<hi rend="small">二｜炙</hi><hi rend="small">分</hi></ab>
+<ab xml:id="c026R08" type="column" n="R08">方　桂枝<hi rend="small">八｜分</hi>甘草<hi rend="small">二分｜炙</hi></ab>
 <ab xml:id="c026R09" type="column" n="R09">右二味以水一合煎取五勺</ab>
 <ab xml:id="c026R10" type="column" n="R10">頓服</ab>
 <ab xml:id="c026R11" type="column" n="R11">○按此方單温養膻中之劑</ab>
@@ -565,7 +565,7 @@
 <ab xml:id="c026L02" type="column" n="L02">證　臍下悸者</ab>
 <ab xml:id="c026L03" type="column" n="L03">脉　<hi rend="small">同上而尺中稍有力</hi></ab>
 <ab xml:id="c026L04" type="column" n="L04">治　茯苓桂枝甘草大棗湯</ab>
-<ab xml:id="c026L05" type="column" n="L05">方　茯苓<hi rend="small">五｜分</hi>桂枝<hi rend="small">四｜分</hi>甘草<hi rend="small">二｜炙</hi><hi rend="small">分</hi></ab>
+<ab xml:id="c026L05" type="column" n="L05">方　茯苓<hi rend="small">五｜分</hi>桂枝<hi rend="small">四｜分</hi>甘草<hi rend="small">二分｜炙</hi></ab>
 <ab xml:id="c026L06" type="column" n="L06">大棗<hi rend="small">五｜分</hi></ab>
 <ab xml:id="c026L07" type="column" n="L07">右四味以水一合五勺煎取</ab>
 <ab xml:id="c026L08" type="column" n="L08">五勺温服</ab>
@@ -579,34 +579,34 @@
 <ab xml:id="c027R03" type="column" n="R03">脉　<hi rend="small">濡弱</hi></ab>
 <ab xml:id="c027R04" type="column" n="R04">治　厚朴生薑半夏甘草人參湯</ab>
 <ab xml:id="c027R05" type="column" n="R05">方　厚朴<hi rend="small">炙</hi>生薑　半夏<hi rend="small">各五｜分</hi></ab>
-<ab xml:id="c027R06" type="column" n="R06">甘草<hi rend="small">二｜炙</hi><hi rend="small">分</hi>人參<hi rend="small">一｜分</hi></ab>
+<ab xml:id="c027R06" type="column" n="R06">甘草<hi rend="small">二分｜炙</hi>人參<hi rend="small">一｜分</hi></ab>
 <ab xml:id="c027R07" type="column" n="R07">右五味以水三合煎取一合</ab>
 <ab xml:id="c027R08" type="column" n="R08">温服</ab>
-<ab xml:id="c027R09" type="column" n="R09">○按此方消補兼行之劑而</ab>
-<ab xml:id="c027R10" type="column" n="R10">胃虚停滯者宜用之<hi rend="small">後世平胃</hi></ab>
+<ab xml:id="c027R09" type="column" n="R09">○按此方消<hi rend="small"><unclear>散</unclear></hi>補兼行之劑而</ab>
+<ab xml:id="c027R10" type="column" n="R10">胃虚停滯者宜用之<hi rend="small">後世<unclear>平</unclear>胃</hi></ab>
 <ab xml:id="c027R11" type="column" n="R11">因　發汗解後</ab>
 <ab xml:id="c027R12" type="column" n="R12">證　身為振振搖胸脇支滿目眩</ab>
-<ab xml:id="c027L01" type="column" n="L01">短氣<hi rend="small">喻昌曰呼氣之短用苓｜桂术甘湯以通其陽吸</hi></ab>
+<ab xml:id="c027L01" type="column" n="L01">短氣<hi rend="small">喩昌曰呼氣之短用苓｜桂术甘湯以通其陽吸</hi></ab>
 <ab xml:id="c027L02" type="column" n="L02"><hi rend="small">氣之短用腎氣丸以通其陰</hi></ab>
 <ab xml:id="c027L03" type="column" n="L03">脉　<hi rend="small">浮而細滑○本條缺脉從金｜匱淡飲病脉例補之</hi></ab>
 <ab xml:id="c027L04" type="column" n="L04">治　茯苓桂枝白术甘草湯</ab>
-<ab xml:id="c027L05" type="column" n="L05">方　茯苓<hi rend="small">八｜分</hi>桂枝<hi rend="small">六｜分</hi>甘草<hi rend="small">二｜炙</hi><hi rend="small">分</hi></ab>
+<ab xml:id="c027L05" type="column" n="L05">方　茯苓<hi rend="small">八｜分</hi>桂枝<hi rend="small">六｜分</hi>甘草<hi rend="small">二分｜炙</hi></ab>
 <ab xml:id="c027L06" type="column" n="L06">白术<hi rend="small">四｜分</hi></ab>
 <ab xml:id="c027L07" type="column" n="L07">右四味以水二合煎取一合</ab>
 <ab xml:id="c027L08" type="column" n="L08">温服</ab>
 <ab xml:id="c027L09" type="column" n="L09">○按此方滌飲與扶陽並施</ab>
 <ab xml:id="c027L10" type="column" n="L10">之劑而陽虚停水者宜從小</ab>
 <ab xml:id="c027L11" type="column" n="L11">便去之</ab>
-<ab xml:id="c027L12" type="column" n="L12">因　發汗後</ab>
+<ab xml:id="c027L12" type="column" n="L12">因　發汗病解後</ab>
 <pb n="028" facs="https://kokusho.nijl.ac.jp/biblio/300054888/canvas/27"/>
 <ab xml:id="c028R01" type="column" n="R01">證　反惡寒者</ab>
 <ab xml:id="c028R02" type="column" n="R02">脉　<hi rend="small">證屬氣血兩虚則脉自微濇</hi></ab>
 <ab xml:id="c028R03" type="column" n="R03">治　勺藥甘草附子湯</ab>
-<ab xml:id="c028R04" type="column" n="R04">方　勺藥<hi rend="small">六｜分</hi>甘草<hi rend="small">六｜炙</hi><hi rend="small">分</hi>附子<hi rend="small">四分｜炮</hi></ab>
+<ab xml:id="c028R04" type="column" n="R04">方　勺藥<hi rend="small">六｜分</hi>甘草<hi rend="small">六分｜炙</hi>附子<hi rend="small">四分｜炮</hi></ab>
 <ab xml:id="c028R05" type="column" n="R05">右三味以水一合五勺煎取</ab>
 <ab xml:id="c028R06" type="column" n="R06">六勺温服</ab>
 <ab xml:id="c028R07" type="column" n="R07">○按此方陰陽兩補之劑而</ab>
-<ab xml:id="c028R08" type="column" n="R08">發汗後營衛不調和者宜用</ab>
+<ab xml:id="c028R08" type="column" n="R08">發汗後營<unclear>衛</unclear>不調和者宜用</ab>
 <ab xml:id="c028R09" type="column" n="R09">之</ab>
 <ab xml:id="c028R10" type="column" n="R10">因　太陽病發汗汗出不解</ab>
 <ab xml:id="c028R11" type="column" n="R11">證　仍發熱心下悸頭眩筋惕肉</ab>
@@ -618,14 +618,14 @@
 <ab xml:id="c028L05" type="column" n="L05">水而此汗後亡陽亦用之者</ab>
 <ab xml:id="c028L06" type="column" n="L06">扶土制水共成温經之功</ab>
 <ab xml:id="c028L07" type="column" n="L07">因　發汗若下之病仍不解</ab>
-<ab xml:id="c028L08" type="column" n="L08">證　煩躁者<hi rend="small">有眞寒證</hi><hi rend="small">或頭暈目眩或筋惕｜肉瞤或四肢微冷或</hi></ab>
+<ab xml:id="c028L08" type="column" n="L08">證　煩躁者<hi rend="small">有<unclear>虚</unclear><unclear>實</unclear>證</hi><hi rend="small">或頭運目眩或筋惕｜肉瞤或四肢微冷或</hi></ab>
 <ab xml:id="c028L09" type="column" n="L09"><hi rend="small">口舌乾燥或舌上赤白苔或｜虚渇好温或冷渇而多不飲</hi></ab>
 <ab xml:id="c028L10" type="column" n="L10"><hi rend="small">若水入則或吐或噦或腹中｜雷鳴或下利</hi></ab>
 <ab xml:id="c028L11" type="column" n="L11">脉　<hi rend="small">微弱緊細或雖有邪勢尺中｜必無力</hi></ab>
 <ab xml:id="c028L12" type="column" n="L12">治　茯苓四逆湯</ab>
 <pb n="029" facs="https://kokusho.nijl.ac.jp/biblio/300054888/canvas/28"/>
 <ab xml:id="c029R01" type="column" n="R01">方　茯苓<hi rend="small">八｜分</hi>人參<hi rend="small">二｜分</hi>附子<hi rend="small">八分｜生用</hi></ab>
-<ab xml:id="c029R02" type="column" n="R02">甘草<hi rend="small">四｜炙</hi><hi rend="small">分</hi>乾薑<hi rend="small">三分</hi></ab>
+<ab xml:id="c029R02" type="column" n="R02">甘草<hi rend="small">四分｜炙</hi>乾薑<hi rend="small">三分</hi></ab>
 <ab xml:id="c029R03" type="column" n="R03">右五味以水二合煎取一合</ab>
 <ab xml:id="c029R04" type="column" n="R04">二勺温服</ab>
 <ab xml:id="c029R05" type="column" n="R05">○按此方追復眞元之劑而</ab>
@@ -634,18 +634,18 @@
 <ab xml:id="c029R08" type="column" n="R08">證　晝日煩躁不得眠夜而安静</ab>
 <ab xml:id="c029R09" type="column" n="R09">不嘔不渇無表證者</ab>
 <ab xml:id="c029R10" type="column" n="R10">脉　沉微</ab>
-<ab xml:id="c029R11" type="column" n="R11">治　乾薑附子湯<hi rend="small">干カ保而不主｜生ハ走為主</hi></ab>
+<ab xml:id="c029R11" type="column" n="R11">治　乾薑附子湯<hi rend="small"><unclear>干</unclear><unclear>カ</unclear>保而不走｜生<unclear>ノ</unclear>走<unclear>為</unclear><unclear>主</unclear></hi></ab>
 <ab xml:id="c029R12" type="column" n="R12">方　乾薑<hi rend="small">一｜錢</hi>附子<hi rend="small">一錢半｜生用</hi></ab>
 <ab xml:id="c029L01" type="column" n="L01">右二味以水三合煎取一合</ab>
-<ab xml:id="c029L02" type="column" n="L02">頓服<hi rend="small">脱陽一<gap reason="illegible"/>劑</hi></ab>
+<ab xml:id="c029L02" type="column" n="L02">頓服<hi rend="small">脱陽一<unclear>病</unclear><unclear>劑也</unclear></hi></ab>
 <ab xml:id="c029L03" type="column" n="L03">○按此方偏補陽之劑而汗</ab>
 <ab xml:id="c029L04" type="column" n="L04">下後屬眞寒者宜用之</ab>
 <ab xml:id="c029L05" type="column" n="L05">因　太陽病下之</ab>
 <ab xml:id="c029L06" type="column" n="L06">證　表未解微喘者</ab>
 <ab xml:id="c029L07" type="column" n="L07">脉　<hi rend="small">表邪仍在則脉亦自浮</hi></ab>
 <ab xml:id="c029L08" type="column" n="L08">治　桂枝加厚朴杏仁湯</ab>
-<ab xml:id="c029L09" type="column" n="L09">方　桂枝<hi rend="small">三｜分</hi>甘草<hi rend="small">二｜炙</hi><hi rend="small">分</hi>生薑<hi rend="small">三｜分</hi></ab>
-<ab xml:id="c029L10" type="column" n="L10">勺藥<hi rend="small">三｜分</hi>大棗<hi rend="small">四｜分</hi>厚朴<hi rend="small">二｜炙</hi><hi rend="small">分</hi></ab>
+<ab xml:id="c029L09" type="column" n="L09">方　桂枝<hi rend="small">三｜分</hi>甘草<hi rend="small">二分｜炙</hi>生薑<hi rend="small">三｜分</hi></ab>
+<ab xml:id="c029L10" type="column" n="L10">勺藥<hi rend="small">三｜分</hi>大棗<hi rend="small">四｜分</hi>厚朴<hi rend="small">二分｜炙</hi></ab>
 <ab xml:id="c029L11" type="column" n="L11">杏仁<hi rend="small">五｜分</hi></ab>
 <ab xml:id="c029L12" type="column" n="L12">右七味以水二合煎取一合</ab>
 <pb n="030" facs="https://kokusho.nijl.ac.jp/biblio/300054888/canvas/29"/>
@@ -656,13 +656,13 @@
 <ab xml:id="c030R05" type="column" n="R05">證　利遂不止喘而汗出者</ab>
 <ab xml:id="c030R06" type="column" n="R06">脉　促<hi rend="small">浮大而數時一止復來也</hi></ab>
 <ab xml:id="c030R07" type="column" n="R07">治　葛根黄芩黄連湯</ab>
-<ab xml:id="c030R08" type="column" n="R08">方　葛根<hi rend="small">五｜分</hi>甘草<hi rend="small">二｜炙</hi><hi rend="small">分</hi>黄芩<hi rend="small">三｜分</hi></ab>
+<ab xml:id="c030R08" type="column" n="R08">方　葛根<hi rend="small">五｜分</hi>甘草<hi rend="small">二分｜炙</hi>黄芩<hi rend="small">三｜分</hi></ab>
 <ab xml:id="c030R09" type="column" n="R09">黄連<hi rend="small">三｜分</hi></ab>
 <ab xml:id="c030R10" type="column" n="R10">右四味以水二合五勺先煎</ab>
 <ab xml:id="c030R11" type="column" n="R11">葛根減一合内諸藥煎取一</ab>
 <ab xml:id="c030R12" type="column" n="R12">合温服</ab>
 <ab xml:id="c030L01" type="column" n="L01">○按此方解陽明表邪清中</ab>
-<ab xml:id="c030L02" type="column" n="L02">焦裏熱之劑而下後協熱利</ab>
+<ab xml:id="c030L02" type="column" n="L02">焦裏熱之劑而下後<unclear>恊</unclear>熱利</ab>
 <ab xml:id="c030L03" type="column" n="L03">者宜用之</ab>
 <ab xml:id="c030L04" type="column" n="L04">因　發汗吐下後不解熱結在裏</ab>
 <ab xml:id="c030L05" type="column" n="L05">證　表裏俱熱時時惡風<hi rend="small">假寒</hi>大</ab>
@@ -671,7 +671,7 @@
 <ab xml:id="c030L08" type="column" n="L08">脉　洪大或浮滑</ab>
 <ab xml:id="c030L09" type="column" n="L09">治　白虎加人參湯</ab>
 <ab xml:id="c030L10" type="column" n="L10">方　<hi rend="small">於白虎湯方中加人參三分｜白虎湯見陽明篇</hi></ab>
-<ab xml:id="c030L11" type="column" n="L11">○按此方涼熱生津之劑而</ab>
+<ab xml:id="c030L11" type="column" n="L11">○按此方凉熱生津之劑而</ab>
 <ab xml:id="c030L12" type="column" n="L12">胃火亢盛者宜用之</ab>
 <pb n="031" facs="https://kokusho.nijl.ac.jp/biblio/300054888/canvas/30"/>
 <ab xml:id="c031R01" type="column" n="R01">因　傷寒八九日下之</ab>
@@ -691,11 +691,11 @@
 <ab xml:id="c031L03" type="column" n="L03">逆者宜用之</ab>
 <ab xml:id="c031L04" type="column" n="L04">因　傷寒脉浮醫以火迫劫之亡</ab>
 <ab xml:id="c031L05" type="column" n="L05">陽</ab>
-<ab xml:id="c031L06" type="column" n="L06">證　驚狂卧起不安者</ab>
+<ab xml:id="c031L06" type="column" n="L06">證　驚狂臥起不安者</ab>
 <ab xml:id="c031L07" type="column" n="L07">脉　<hi rend="small">微數</hi></ab>
 <ab xml:id="c031L08" type="column" n="L08">治　桂枝去勺藥加蜀漆牡蠣龍</ab>
 <ab xml:id="c031L09" type="column" n="L09">骨救逆湯</ab>
-<ab xml:id="c031L10" type="column" n="L10">方　桂枝<hi rend="small">三｜分</hi>甘草<hi rend="small">二｜炙</hi><hi rend="small">分</hi>生薑<hi rend="small">三｜分</hi></ab>
+<ab xml:id="c031L10" type="column" n="L10">方　桂枝<hi rend="small">三｜分</hi>甘草<hi rend="small">二分｜炙</hi>生薑<hi rend="small">三｜分</hi></ab>
 <ab xml:id="c031L11" type="column" n="L11">大棗<hi rend="small">四｜分</hi>牡蠣<hi rend="small">五分｜熬</hi>蜀漆<hi rend="small">三｜分</hi></ab>
 <ab xml:id="c031L12" type="column" n="L12">龍骨<hi rend="small">四｜分</hi></ab>
 <pb n="032" facs="https://kokusho.nijl.ac.jp/biblio/300054888/canvas/31"/>
@@ -728,11 +728,11 @@
 <ab xml:id="c033L01" type="label" n="L01">陽明治例</ab>
 <ab xml:id="c033L02" type="label" n="L02">表證第一</ab>
 <ab xml:id="c033L03" type="column" n="L03">因　賊邪傷肌肉</ab>
-<ab xml:id="c033L04" type="column" n="L04">證　發熱惡寒汗出項背强几几</ab>
+<ab xml:id="c033L04" type="column" n="L04">證　發熱惡寒汗出項背強几几</ab>
 <ab xml:id="c033L05" type="column" n="L05">目疼鼻乾不得眠</ab>
 <ab xml:id="c033L06" type="column" n="L06">脉　<hi rend="small">浮緩而長</hi></ab>
 <ab xml:id="c033L07" type="column" n="L07">治　桂枝加葛根湯</ab>
-<ab xml:id="c033L08" type="column" n="L08">方　葛根<hi rend="small">四｜分</hi>勺藥<hi rend="small">二｜分</hi>甘草<hi rend="small">二｜炙</hi><hi rend="small">分</hi></ab>
+<ab xml:id="c033L08" type="column" n="L08">方　葛根<hi rend="small">四｜分</hi>勺藥<hi rend="small">二｜分</hi>甘草<hi rend="small">二分｜炙</hi></ab>
 <ab xml:id="c033L09" type="column" n="L09">生薑　桂枝<hi rend="small">各三｜分</hi>大棗<hi rend="small">四｜分</hi></ab>
 <ab xml:id="c033L10" type="column" n="L10">右六味以水二合五勺先煎</ab>
 <ab xml:id="c033L11" type="column" n="L11">葛根減五勺内諸藥煎取一</ab>
@@ -741,11 +741,11 @@
 <ab xml:id="c034R01" type="column" n="R01">○按此方解肌之劑而太陽</ab>
 <ab xml:id="c034R02" type="column" n="R02">陽明合病屬表虚者宜用之</ab>
 <ab xml:id="c034R03" type="column" n="R03">因　賊邪徹於經中</ab>
-<ab xml:id="c034R04" type="column" n="R04">證　惡寒發熱無汗項背强几几</ab>
+<ab xml:id="c034R04" type="column" n="R04">證　惡寒發熱無汗項背強几几</ab>
 <ab xml:id="c034R05" type="column" n="R05">目疼鼻乾不得眠自下利</ab>
 <ab xml:id="c034R06" type="column" n="R06">脉　<hi rend="small">浮大而長</hi></ab>
 <ab xml:id="c034R07" type="column" n="R07">治　葛根湯</ab>
-<ab xml:id="c034R08" type="column" n="R08">方　葛根<hi rend="small">四｜分</hi>勺藥<hi rend="small">二｜分</hi>甘草<hi rend="small">二｜炙</hi><hi rend="small">分</hi></ab>
+<ab xml:id="c034R08" type="column" n="R08">方　葛根<hi rend="small">四｜分</hi>勺藥<hi rend="small">二｜分</hi>甘草<hi rend="small">二分｜炙</hi></ab>
 <ab xml:id="c034R09" type="column" n="R09">麻黄　桂枝　生薑<hi rend="small">各三｜分</hi></ab>
 <ab xml:id="c034R10" type="column" n="R10">大棗<hi rend="small">四｜分</hi></ab>
 <ab xml:id="c034R11" type="column" n="R11">右七味以水三合先煎麻黄</ab>
@@ -760,38 +760,38 @@
 <ab xml:id="c034L08" type="column" n="L08">降之嘔自可降也</ab>
 <ab xml:id="c034L09" type="column" n="L09">本府第二</ab>
 <ab xml:id="c034L10" type="column" n="L10">因　經邪流入胃爲小實</ab>
-<ab xml:id="c034L11" type="column" n="L11">證　譫語潮熱心下痞鞕腹中脹</ab>
+<ab xml:id="c034L11" type="column" n="L11">證　讝語潮熱心下痞鞕腹中脹</ab>
 <ab xml:id="c034L12" type="column" n="L12">滿或大便鞕或小便赤澁或</ab>
 <pb n="035" facs="https://kokusho.nijl.ac.jp/biblio/300054888/canvas/34"/>
 <ab xml:id="c035R01" type="column" n="R01">數</ab>
 <ab xml:id="c035R02" type="column" n="R02">脉　滑疾</ab>
 <ab xml:id="c035R03" type="column" n="R03">治　小承氣湯</ab>
-<ab xml:id="c035R04" type="column" n="R04">方　大黄<hi rend="small">四｜分</hi>厚朴<hi rend="small">二｜炙</hi><hi rend="small">分</hi>枳實<hi rend="small">三｜炙</hi><hi rend="small">分</hi></ab>
+<ab xml:id="c035R04" type="column" n="R04">方　大黄<hi rend="small">四｜分</hi>厚朴<hi rend="small">二分｜炙</hi>枳實<hi rend="small">三分｜炙</hi></ab>
 <ab xml:id="c035R05" type="column" n="R05">右三味以水一合五勺煎取</ab>
 <ab xml:id="c035R06" type="column" n="R06">一合温服</ab>
 <ab xml:id="c035R07" type="column" n="R07">○按此方泄下之劑而痞滿</ab>
 <ab xml:id="c035R08" type="column" n="R08">實三證備者宜用之</ab>
 <ab xml:id="c035R09" type="column" n="R09">因　經邪入胃爲燥實</ab>
-<ab xml:id="c035R10" type="column" n="R10">證　譫語潮熱心煩口舌乾燥舌</ab>
+<ab xml:id="c035R10" type="column" n="R10">證　讝語潮熱心煩口舌乾燥舌</ab>
 <ab xml:id="c035R11" type="column" n="R11">上黄赤焦黒飲食喜冷大便</ab>
 <ab xml:id="c035R12" type="column" n="R12">堅鞕不通小便赤澁或數</ab>
 <ab xml:id="c035L01" type="column" n="L01">脉　同上</ab>
 <ab xml:id="c035L02" type="column" n="L02">治　調胃承氣湯</ab>
-<ab xml:id="c035L03" type="column" n="L03">方　甘草<hi rend="small">二｜炙</hi><hi rend="small">分</hi>大黄<hi rend="small">四分｜酒洗</hi>芒消<hi rend="small">五｜分</hi></ab>
+<ab xml:id="c035L03" type="column" n="L03">方　甘草<hi rend="small">二分｜炙</hi>大黄<hi rend="small">四分｜酒洗</hi>芒消<hi rend="small">五｜分</hi></ab>
 <ab xml:id="c035L04" type="column" n="L04">右三味以水一合五勺先煎</ab>
 <ab xml:id="c035L05" type="column" n="L05">二物至一合内芒消更上微</ab>
 <ab xml:id="c035L06" type="column" n="L06">火一二沸頓服</ab>
 <ab xml:id="c035L07" type="column" n="L07">○按此方潤燥泄熱之劑而</ab>
 <ab xml:id="c035L08" type="column" n="L08">燥實堅三證備者宜用之</ab>
 <ab xml:id="c035L09" type="column" n="L09">因　邪熱結於胃中爲大實</ab>
-<ab xml:id="c035L10" type="column" n="L10">證　譫語潮熱心煩痞鞕腹滿口</ab>
+<ab xml:id="c035L10" type="column" n="L10">證　讝語潮熱心煩痞鞕腹滿口</ab>
 <ab xml:id="c035L11" type="column" n="L11">舌乾燥舌上黄赤焦黒飲食</ab>
 <ab xml:id="c035L12" type="column" n="L12">喜冷或不能食大便堅鞕不</ab>
 <pb n="036" facs="https://kokusho.nijl.ac.jp/biblio/300054888/canvas/35"/>
 <ab xml:id="c036R01" type="column" n="R01">通小便赤澁或數</ab>
 <ab xml:id="c036R02" type="column" n="R02">脉　沉實<hi rend="small">有力</hi></ab>
 <ab xml:id="c036R03" type="column" n="R03">治　大承氣湯</ab>
-<ab xml:id="c036R04" type="column" n="R04">方　大黄<hi rend="small">四分｜酒洗</hi>厚朴<hi rend="small">五｜炙</hi><hi rend="small">分</hi>枳實<hi rend="small">五｜分</hi></ab>
+<ab xml:id="c036R04" type="column" n="R04">方　大黄<hi rend="small">四分｜酒洗</hi>厚朴<hi rend="small">五分｜炙</hi>枳實<hi rend="small">五｜分</hi></ab>
 <ab xml:id="c036R05" type="column" n="R05"><hi rend="small">炙</hi>芒消<hi rend="small">三｜分</hi></ab>
 <ab xml:id="c036R06" type="column" n="R06">右四味以水三合先煎二物</ab>
 <ab xml:id="c036R07" type="column" n="R07">取一合五勺内大黄更煎取</ab>
@@ -799,12 +799,12 @@
 <ab xml:id="c036R09" type="column" n="R09">沸温服</ab>
 <ab xml:id="c036R10" type="column" n="R10">○按此方攻裏之劑而痞滿</ab>
 <ab xml:id="c036R11" type="column" n="R11">燥實堅五證全備者宜用之</ab>
-<ab xml:id="c036R12" type="column" n="R12">因　胃氣强而脾約</ab>
+<ab xml:id="c036R12" type="column" n="R12">因　胃氣強而脾約</ab>
 <ab xml:id="c036L01" type="column" n="L01">證　大便秘結小便數</ab>
-<ab xml:id="c036L02" type="column" n="L02">脉　趺陽浮而澁</ab>
+<ab xml:id="c036L02" type="column" n="L02">脉　趺陽浮而濇</ab>
 <ab xml:id="c036L03" type="column" n="L03">治　麻仁丸</ab>
-<ab xml:id="c036L04" type="column" n="L04">方　麻仁<hi rend="small">二｜合</hi>勺藥<hi rend="small">五｜錢</hi>枳實<hi rend="small">五｜炙</hi><hi rend="small">錢</hi></ab>
-<ab xml:id="c036L05" type="column" n="L05">大黄<hi rend="small">一｜錢</hi>厚朴<hi rend="small">十｜炙</hi><hi rend="small">錢</hi>杏仁<hi rend="small">一｜合</hi></ab>
+<ab xml:id="c036L04" type="column" n="L04">方　麻仁<hi rend="small">二｜合</hi>勺藥<hi rend="small">五｜錢</hi>枳實<hi rend="small">五錢｜炙</hi></ab>
+<ab xml:id="c036L05" type="column" n="L05">大黄<hi rend="small">十｜錢</hi>厚朴<hi rend="small">十錢｜炙</hi>杏仁<hi rend="small">一｜合</hi></ab>
 <ab xml:id="c036L06" type="column" n="L06">右六味蜜和丸如梧桐子大</ab>
 <ab xml:id="c036L07" type="column" n="L07">飲服十丸日三服漸加以知</ab>
 <ab xml:id="c036L08" type="column" n="L08">爲度</ab>
@@ -813,9 +813,9 @@
 <ab xml:id="c036L11" type="column" n="L11">因　胃氣弱而津液内竭</ab>
 <ab xml:id="c036L12" type="column" n="L12">證　燥屎至肛門秘結不通</ab>
 <pb n="037" facs="https://kokusho.nijl.ac.jp/biblio/300054888/canvas/36"/>
-<ab xml:id="c037R01" type="column" n="R01">脉　<hi rend="small">證候腸胃枯燥則脉中無滋｜潤可知已</hi></ab>
+<ab xml:id="c037R01" type="column" n="R01">脉　<hi rend="small">證係腸胃枯燥則脉中無滋｜潤可知已</hi></ab>
 <ab xml:id="c037R02" type="column" n="R02">治　宜蜜煎導而通之若土瓜根</ab>
-<ab xml:id="c037R03" type="column" n="R03">及大猪膽汁皆可爲導</ab>
+<ab xml:id="c037R03" type="column" n="R03">及大猪膽汁皆可為導</ab>
 <ab xml:id="c037R04" type="column" n="R04">方　蜜七勺</ab>
 <ab xml:id="c037R05" type="column" n="R05">右一味内銅器内微火煎之</ab>
 <ab xml:id="c037R06" type="column" n="R06">稍凝似飴狀攪之勿令焦著</ab>
@@ -839,7 +839,7 @@
 <ab xml:id="c037L12" type="column" n="L12">脉　浮滑</ab>
 <pb n="038" facs="https://kokusho.nijl.ac.jp/biblio/300054888/canvas/37"/>
 <ab xml:id="c038R01" type="column" n="R01">治　白虎湯</ab>
-<ab xml:id="c038R02" type="column" n="R02">方　知母<hi rend="small">六｜分</hi>石膏<hi rend="small">一｜錢</hi>甘草<hi rend="small">二｜炙</hi><hi rend="small">分</hi></ab>
+<ab xml:id="c038R02" type="column" n="R02">方　知母<hi rend="small">六｜分</hi>石膏<hi rend="small">一｜錢</hi>甘草<hi rend="small">二分｜炙</hi></ab>
 <ab xml:id="c038R03" type="column" n="R03">粳米<hi rend="small">六｜分</hi></ab>
 <ab xml:id="c038R04" type="column" n="R04">右四味以水三合煎取一合</ab>
 <ab xml:id="c038R05" type="column" n="R05">温服</ab>
@@ -848,7 +848,7 @@
 <ab xml:id="c038R08" type="column" n="R08">因　胃寒</ab>
 <ab xml:id="c038R09" type="column" n="R09">證　咽中乾燥心下痞鞕臍上動</ab>
 <ab xml:id="c038R10" type="column" n="R10">氣嘔吐下利四肢微冷</ab>
-<ab xml:id="c038R11" type="column" n="R11">脉　微澁</ab>
+<ab xml:id="c038R11" type="column" n="R11">脉　微濇</ab>
 <ab xml:id="c038R12" type="column" n="R12">治　理中湯并丸</ab>
 <ab xml:id="c038L01" type="column" n="L01">方　人參　乾薑　甘草<hi rend="small">炙</hi>　白术</ab>
 <ab xml:id="c038L02" type="column" n="L02"><hi rend="small">各三｜分</hi></ab>
@@ -860,10 +860,10 @@
 <ab xml:id="c038L08" type="column" n="L08">中焦胃陽虚冷者宜用之</ab>
 <ab xml:id="c038L09" type="column" n="L09">因　同上</ab>
 <ab xml:id="c038L10" type="column" n="L10">證　四肢厥冷咽中乾煩躁吐逆</ab>
-<ab xml:id="c038L11" type="column" n="L11">脉　<hi rend="small">微澁或細數無力</hi></ab>
+<ab xml:id="c038L11" type="column" n="L11">脉<hi rend="small">微濇或細數無力</hi></ab>
 <ab xml:id="c038L12" type="column" n="L12">治　甘草乾薑湯</ab>
 <pb n="039" facs="https://kokusho.nijl.ac.jp/biblio/300054888/canvas/38"/>
-<ab xml:id="c039R01" type="column" n="R01">方　甘草<hi rend="small">四｜炙</hi><hi rend="small">分</hi>乾薑<hi rend="small">二｜分</hi></ab>
+<ab xml:id="c039R01" type="column" n="R01">方　甘草<hi rend="small">四分｜炙</hi>乾薑<hi rend="small">二｜分</hi></ab>
 <ab xml:id="c039R02" type="column" n="R02">右二味以水一合煎取五勺</ab>
 <ab xml:id="c039R03" type="column" n="R03">温服</ab>
 <ab xml:id="c039R04" type="column" n="R04">○按此方亦温中之劑而胃</ab>
@@ -897,7 +897,7 @@
 <ab xml:id="c040R07" type="column" n="R07">如漆燥結則晦如煤此爲明</ab>
 <ab xml:id="c040R08" type="column" n="R08">辨也</ab>
 <ab xml:id="c040R09" type="column" n="R09">因　膀胱熱</ab>
-<ab xml:id="c040R10" type="column" n="R10">證　發熱渴欲飲水小便不利者</ab>
+<ab xml:id="c040R10" type="column" n="R10">證　發熱渇欲飲水小便不利者</ab>
 <ab xml:id="c040R11" type="column" n="R11">脉　浮<hi rend="small">大而數</hi></ab>
 <ab xml:id="c040R12" type="column" n="R12">治　猪苓湯</ab>
 <ab xml:id="c040L01" type="column" n="L01">方　猪苓　茯苓　澤瀉　皮膠</ab>
@@ -916,7 +916,7 @@
 <ab xml:id="c041L06" type="column" n="L06">脉　<hi rend="small">浮弦</hi></ab>
 <ab xml:id="c041L07" type="column" n="L07">治　柴胡桂枝湯</ab>
 <ab xml:id="c041L08" type="column" n="L08">方　桂枝　勺藥　生薑　黄芩</ab>
-<ab xml:id="c041L09" type="column" n="L09">人參<hi rend="small">各一分｜五厘</hi>甘草<hi rend="small">一｜炙</hi><hi rend="small">分</hi>半夏</ab>
+<ab xml:id="c041L09" type="column" n="L09">人參<hi rend="small">各一分｜五厘</hi>甘草<hi rend="small">一分｜炙</hi>半夏</ab>
 <ab xml:id="c041L10" type="column" n="L10"><hi rend="small">二分｜五厘</hi>大棗<hi rend="small">二｜分</hi>柴胡<hi rend="small">四｜分</hi></ab>
 <ab xml:id="c041L11" type="column" n="L11">右九味以水二合煎取一合</ab>
 <ab xml:id="c041L12" type="column" n="L12">温服</ab>
@@ -925,7 +925,7 @@
 <ab xml:id="c042R02" type="column" n="R02">治之劑而太陽邪盛少陽未</ab>
 <ab xml:id="c042R03" type="column" n="R03">盛者宜用之</ab>
 <ab xml:id="c042R04" type="column" n="R04">因　賊邪在表裏之間裏邪盛</ab>
-<ab xml:id="c042R05" type="column" n="R05">證　往來寒熱胃脅苦滿嘿嘿不</ab>
+<ab xml:id="c042R05" type="column" n="R05">證　往來寒熱胷脅苦滿嘿嘿不</ab>
 <ab xml:id="c042R06" type="column" n="R06">欲飲食心煩乾嘔目眩耳聾</ab>
 <ab xml:id="c042R07" type="column" n="R07">口苦咽乾舌上黄白苔小便</ab>
 <ab xml:id="c042R08" type="column" n="R08">黄赤色飲食喜冷惡熱者</ab>
@@ -938,7 +938,7 @@
 <ab xml:id="c042L03" type="column" n="L03">○按此方和解之劑而半表</ab>
 <ab xml:id="c042L04" type="column" n="L04">裏熱無裏虚者宜用之</ab>
 <ab xml:id="c042L05" type="column" n="L05">因　邪在表裏之間液燥</ab>
-<ab xml:id="c042L06" type="column" n="L06">證　胃脅滿而微結小便不利渴</ab>
+<ab xml:id="c042L06" type="column" n="L06">證　胷脅滿而微結小便不利渇</ab>
 <ab xml:id="c042L07" type="column" n="L07">而不嘔但頭汗出往來寒熱</ab>
 <ab xml:id="c042L08" type="column" n="L08">心煩者</ab>
 <ab xml:id="c042L09" type="column" n="L09">脉　<hi rend="small">浮弦</hi></ab>
@@ -958,7 +958,7 @@
 <ab xml:id="c043R10" type="column" n="R10">脉　<hi rend="small">弦大而有力</hi></ab>
 <ab xml:id="c043R11" type="column" n="R11">治　大柴胡湯</ab>
 <ab xml:id="c043R12" type="column" n="R12">方　柴胡<hi rend="small">八｜分</hi>黄芩<hi rend="small">三｜分</hi>勺藥<hi rend="small">三｜分</hi>半夏</ab>
-<ab xml:id="c043L01" type="column" n="L01"><hi rend="small">五｜分</hi>生薑<hi rend="small">五｜分</hi>枳實<hi rend="small">三｜炙</hi><hi rend="small">分</hi>大棗<hi rend="small">四｜分</hi></ab>
+<ab xml:id="c043L01" type="column" n="L01"><hi rend="small">五｜分</hi>生薑<hi rend="small">五｜分</hi>枳實<hi rend="small">三分｜炙</hi>大棗<hi rend="small">四｜分</hi></ab>
 <ab xml:id="c043L02" type="column" n="L02">大黄<hi rend="small">二｜分</hi></ab>
 <ab xml:id="c043L03" type="column" n="L03">右八味以水三合煎取一合</ab>
 <ab xml:id="c043L04" type="column" n="L04">五勺去滓再煎取一合温服</ab>
@@ -966,7 +966,7 @@
 <ab xml:id="c043L06" type="column" n="L06">劑而少陽陽明合病裏實者</ab>
 <ab xml:id="c043L07" type="column" n="L07">宜用之</ab>
 <ab xml:id="c043L08" type="column" n="L08">因　同上而燥氣甚</ab>
-<ab xml:id="c043L09" type="column" n="L09">證　<unclear>胃</unclear>脇苦滿而嘔日晡所發潮</ab>
+<ab xml:id="c043L09" type="column" n="L09">證　胷脇苦滿而嘔日晡所發潮</ab>
 <ab xml:id="c043L10" type="column" n="L10">熱<hi rend="small">大便結燥不通者</hi></ab>
 <ab xml:id="c043L11" type="column" n="L11">脉　<hi rend="small">弦大而數</hi></ab>
 <ab xml:id="c043L12" type="column" n="L12">治　柴胡加芒消湯</ab>
@@ -978,7 +978,7 @@
 <ab xml:id="c044R05" type="column" n="R05">下中兼和之意也</ab>
 <ab xml:id="c044R06" type="column" n="R06">因　少陽太陰合病</ab>
 <ab xml:id="c044R07" type="column" n="R07">證　少陽證兼腹中急痛者</ab>
-<ab xml:id="c044R08" type="column" n="R08">脉　寸口澁尺中弦</ab>
+<ab xml:id="c044R08" type="column" n="R08">脉　寸口濇尺中弦</ab>
 <ab xml:id="c044R09" type="column" n="R09">治　<hi rend="small">先與小建中湯後與小柴胡｜湯</hi></ab>
 <ab xml:id="c044R10" type="column" n="R10">方　<hi rend="small">小建中湯見太陰篇小柴胡｜湯見上</hi></ab>
 <ab xml:id="c044R11" type="column" n="R11">○此陽證兼陰虚者先補後</ab>
@@ -989,7 +989,7 @@
 <ab xml:id="c044L04" type="column" n="L04">滿下利而有太陽表證者</ab>
 <ab xml:id="c044L05" type="column" n="L05">脉　<hi rend="small">數</hi></ab>
 <ab xml:id="c044L06" type="column" n="L06">治　黄芩湯</ab>
-<ab xml:id="c044L07" type="column" n="L07">方　黄芩<hi rend="small">三｜分</hi>勺藥<hi rend="small">二｜分</hi>甘草<hi rend="small">二｜炙</hi><hi rend="small">分</hi></ab>
+<ab xml:id="c044L07" type="column" n="L07">方　黄芩<hi rend="small">三｜分</hi>勺藥<hi rend="small">二｜分</hi>甘草<hi rend="small">二分｜炙</hi></ab>
 <ab xml:id="c044L08" type="column" n="L08">大棗<hi rend="small">四｜分</hi></ab>
 <ab xml:id="c044L09" type="column" n="L09">右四味以水一合五勺煎取</ab>
 <ab xml:id="c044L10" type="column" n="L10">五勺温服</ab>
@@ -1007,11 +1007,11 @@
 <ab xml:id="c045R09" type="column" n="R09">邪無留結耳</ab>
 <ab xml:id="c045R10" type="column" n="R10">熱入血室第三</ab>
 <ab xml:id="c045R11" type="column" n="R11">因　婦人中風經水適來</ab>
-<ab xml:id="c045R12" type="column" n="R12">證　熱除而身凉冐脅下滿如結</ab>
-<ab xml:id="c045L01" type="column" n="L01">冐狀譫語者</ab>
+<ab xml:id="c045R12" type="column" n="R12">證　熱除而身凉胷脅下滿如結</ab>
+<ab xml:id="c045L01" type="column" n="L01">胷狀讝語者</ab>
 <ab xml:id="c045L02" type="column" n="L02">脉　遲</ab>
 <ab xml:id="c045L03" type="column" n="L03">治　當刺期門隨其實而取之</ab>
-<ab xml:id="c045L04" type="column" n="L04">○喩昌曰期門者肝之募也</ab>
+<ab xml:id="c045L04" type="column" n="L04">○喻昌曰期門者肝之募也</ab>
 <ab xml:id="c045L05" type="column" n="L05">隨其實而瀉之瀉肝之實也</ab>
 <ab xml:id="c045L06" type="column" n="L06">因　血弱氣盡腠理開邪氣因入</ab>
 <ab xml:id="c045L07" type="column" n="L07">經水適斷者</ab>
@@ -1028,7 +1028,7 @@
 <ab xml:id="c046L02" type="label" n="L02">兩感第一</ab>
 <ab xml:id="c046L03" type="column" n="L03">因　表邪侮脾土</ab>
 <ab xml:id="c046L04" type="column" n="L04">證　或吐利或腹滿或腹痛</ab>
-<ab xml:id="c046L05" type="column" n="L05">脉　浮<hi rend="small">緩○喩昌曰浮緊當用麻｜黄湯更不待言矣</hi></ab>
+<ab xml:id="c046L05" type="column" n="L05">脉　浮<hi rend="small">緩○喻昌曰浮緊當用麻｜黄湯更不待言矣</hi></ab>
 <ab xml:id="c046L06" type="column" n="L06">治　桂枝湯</ab>
 <ab xml:id="c046L07" type="column" n="L07">方　<hi rend="small">見太陽篇</hi></ab>
 <ab xml:id="c046L08" type="column" n="L08">○程應旄曰此太陰中之太</ab>
@@ -1037,7 +1037,7 @@
 <ab xml:id="c046L11" type="column" n="L11">因　表邪乘虚陷於太陰</ab>
 <ab xml:id="c046L12" type="column" n="L12">證　腹滿時痛者</ab>
 <pb n="047" facs="https://kokusho.nijl.ac.jp/biblio/300054888/canvas/46"/>
-<ab xml:id="c047R01" type="column" n="R01">脉　浮<hi rend="small">按之無力</hi></ab>
+<ab xml:id="c047R01" type="column" n="R01">脉　浮按之無力</ab>
 <ab xml:id="c047R02" type="column" n="R02">治　桂枝加勺藥湯</ab>
 <ab xml:id="c047R03" type="column" n="R03">方　於桂枝湯方内更加勺藥三</ab>
 <ab xml:id="c047R04" type="column" n="R04">分隨前共六分餘依桂枝湯</ab>
@@ -1055,7 +1055,7 @@
 <ab xml:id="c047L04" type="column" n="L04">少加大黄微示調胃之方也</ab>
 <ab xml:id="c047L05" type="column" n="L05">本藏第二</ab>
 <ab xml:id="c047L06" type="column" n="L06">因　寒在脾胃</ab>
-<ab xml:id="c047L07" type="column" n="L07">證　自利不渴者</ab>
+<ab xml:id="c047L07" type="column" n="L07">證　自利不渇者</ab>
 <ab xml:id="c047L08" type="column" n="L08">脉　<hi rend="small">沉微</hi></ab>
 <ab xml:id="c047L09" type="column" n="L09">治　四逆輩<hi rend="small">理中眞武附子等湯｜之類</hi></ab>
 <ab xml:id="c047L10" type="column" n="L10">方　<hi rend="small">見陽明少陰篇</hi></ab>
@@ -1069,14 +1069,14 @@
 <ab xml:id="c048R05" type="column" n="R05">煩熱而無嘔吐下利者</ab>
 <ab xml:id="c048R06" type="column" n="R06">脉　<hi rend="small">沉細</hi></ab>
 <ab xml:id="c048R07" type="column" n="R07">治　小建中湯</ab>
-<ab xml:id="c048R08" type="column" n="R08">方　桂枝<hi rend="small">三｜分</hi>甘草<hi rend="small">二｜炙</hi><hi rend="small">分</hi>大棗<hi rend="small">四｜分</hi></ab>
+<ab xml:id="c048R08" type="column" n="R08">方　桂枝<hi rend="small">三｜分</hi>甘草<hi rend="small">二分｜炙</hi>大棗<hi rend="small">四｜分</hi></ab>
 <ab xml:id="c048R09" type="column" n="R09">勺藥<hi rend="small">六｜分</hi>生薑<hi rend="small">三｜分</hi>膠飴<hi rend="small">一｜勺</hi></ab>
 <ab xml:id="c048R10" type="column" n="R10">右五味以水二合煎取一合</ab>
 <ab xml:id="c048R11" type="column" n="R11">去滓内膠飴更上微火消解</ab>
 <ab xml:id="c048R12" type="column" n="R12">温服</ab>
 <ab xml:id="c048L01" type="column" n="L01">○又脚攣急者勺藥甘草湯</ab>
 <ab xml:id="c048L02" type="column" n="L02">主之</ab>
-<ab xml:id="c048L03" type="column" n="L03">方　勺藥<hi rend="small">一｜錢</hi>甘草<hi rend="small">五｜炙</hi><hi rend="small">分</hi></ab>
+<ab xml:id="c048L03" type="column" n="L03">方　勺藥<hi rend="small">一｜錢</hi>甘草<hi rend="small">五分｜炙</hi></ab>
 <ab xml:id="c048L04" type="column" n="L04">右二味以水一合煎取五勺</ab>
 <ab xml:id="c048L05" type="column" n="L05">温服</ab>
 <ab xml:id="c048L06" type="column" n="L06">○按此方緩急之劑而屬脾</ab>
@@ -1087,7 +1087,7 @@
 <ab xml:id="c048L11" type="column" n="L11">脉　<hi rend="small">沉數</hi></ab>
 <ab xml:id="c048L12" type="column" n="L12">治　梔子蘗皮湯</ab>
 <pb n="049" facs="https://kokusho.nijl.ac.jp/biblio/300054888/canvas/48"/>
-<ab xml:id="c049R01" type="column" n="R01">方　梔子<hi rend="small">七｜分</hi>甘草<hi rend="small">一｜炙</hi><hi rend="small">分</hi>黄蘗<hi rend="small">二｜分</hi></ab>
+<ab xml:id="c049R01" type="column" n="R01">方　梔子<hi rend="small">七｜分</hi>甘草<hi rend="small">一分｜炙</hi>黄蘗<hi rend="small">二｜分</hi></ab>
 <ab xml:id="c049R02" type="column" n="R02">右三味以水一合五勺煎取</ab>
 <ab xml:id="c049R03" type="column" n="R03">五勺温服</ab>
 <ab xml:id="c049R04" type="column" n="R04">○按此方清冷之劑而溼熱</ab>
@@ -1110,14 +1110,14 @@
 <ab xml:id="c050L05" type="column" n="L05">但欲寐</ab>
 <ab xml:id="c050L06" type="column" n="L06">脉　沉<hi rend="small">大</hi></ab>
 <ab xml:id="c050L07" type="column" n="L07">治　麻黄細辛附子湯</ab>
-<ab xml:id="c050L08" type="column" n="L08">方　麻黄<hi rend="small">五｜分</hi>細辛<hi rend="small">五｜分</hi>附子<hi rend="small">四｜炮</hi><hi rend="small">分</hi></ab>
+<ab xml:id="c050L08" type="column" n="L08">方　麻黄<hi rend="small">五｜分</hi>細辛<hi rend="small">五｜分</hi>附子<hi rend="small">四分｜炮</hi></ab>
 <ab xml:id="c050L09" type="column" n="L09">右三味以水三合先煎麻黄</ab>
 <ab xml:id="c050L10" type="column" n="L10">減五勺去上沫内諸藥煎取</ab>
 <ab xml:id="c050L11" type="column" n="L11">一合温服</ab>
 <ab xml:id="c050L12" type="column" n="L12">○又因同上而表邪輕者麻</ab>
 <pb n="051" facs="https://kokusho.nijl.ac.jp/biblio/300054888/canvas/50"/>
 <ab xml:id="c051R01" type="column" n="R01">黄附子甘草湯主之</ab>
-<ab xml:id="c051R02" type="column" n="R02">方　麻黄<hi rend="small">五｜分</hi>甘草<hi rend="small">二｜炙</hi><hi rend="small">分</hi>附子<hi rend="small">四｜炮</hi><hi rend="small">分</hi></ab>
+<ab xml:id="c051R02" type="column" n="R02">方　麻黄<hi rend="small">五｜分</hi>甘草<hi rend="small">二分｜炙</hi>附子<hi rend="small">四分｜炮</hi></ab>
 <ab xml:id="c051R03" type="column" n="R03">右三味以水二合先煎麻黄</ab>
 <ab xml:id="c051R04" type="column" n="R04">一兩沸去上沫内諸藥煎取</ab>
 <ab xml:id="c051R05" type="column" n="R05">一合温服</ab>
@@ -1131,8 +1131,8 @@
 <ab xml:id="c051L01" type="column" n="L01">惡寒面赤色</ab>
 <ab xml:id="c051L02" type="column" n="L02">脉　沉微欲絶</ab>
 <ab xml:id="c051L03" type="column" n="L03">治　通脉四逆湯</ab>
-<ab xml:id="c051L04" type="column" n="L04">方　甘草<hi rend="small">二｜炙</hi><hi rend="small">分</hi>附子<hi rend="small">七分｜生用</hi>乾薑<hi rend="small">三｜分</hi></ab>
-<ab xml:id="c051L05" type="column" n="L05"><hi rend="small">强人可｜四分</hi></ab>
+<ab xml:id="c051L04" type="column" n="L04">方　甘草<hi rend="small">二分｜炙</hi>附子<hi rend="small">七分｜生用</hi>乾薑<hi rend="small">三｜分</hi></ab>
+<ab xml:id="c051L05" type="column" n="L05"><hi rend="small">強人可｜四分</hi></ab>
 <ab xml:id="c051L06" type="column" n="L06">右三味以水一合五勺煎取</ab>
 <ab xml:id="c051L07" type="column" n="L07">七勺温服</ab>
 <ab xml:id="c051L08" type="column" n="L08">○按此方追復元陽之劑而</ab>
@@ -1167,12 +1167,12 @@
 <ab xml:id="c052L12" type="column" n="L12">之寒而調其逆也</ab>
 <pb n="053" facs="https://kokusho.nijl.ac.jp/biblio/300054888/canvas/52"/>
 <ab xml:id="c053R01" type="column" n="R01">因　陰虚火動</ab>
-<ab xml:id="c053R02" type="column" n="R02">證　身寒欲寐下利咽痛冐滿心</ab>
+<ab xml:id="c053R02" type="column" n="R02">證　身寒欲寐下利咽痛<unclear>胷</unclear>滿心</ab>
 <ab xml:id="c053R03" type="column" n="R03">煩者</ab>
 <ab xml:id="c053R04" type="column" n="R04">脉　<hi rend="small">沉細數</hi></ab>
 <ab xml:id="c053R05" type="column" n="R05">治　猪膚湯</ab>
 <ab xml:id="c053R06" type="column" n="R06">方　猪膚<hi rend="small">五｜錢</hi>蜜<hi rend="small">四｜錢</hi>白粉<hi rend="small">一錢熬香｜白粉白梁</hi></ab>
-<ab xml:id="c053R07" type="column" n="R07"><hi rend="small">粉即今｜之粟也</hi></ab>
+<ab xml:id="c053R07" type="column" n="R07"><hi rend="small">粉即今｜之<unclear>栗</unclear>也</hi></ab>
 <ab xml:id="c053R08" type="column" n="R08">右三味以水三合先煎猪膚</ab>
 <ab xml:id="c053R09" type="column" n="R09">取一合五勺去滓内粉蜜和</ab>
 <ab xml:id="c053R10" type="column" n="R10">温服</ab>
@@ -1181,7 +1181,7 @@
 <ab xml:id="c053L01" type="column" n="L01">因　同上</ab>
 <ab xml:id="c053L02" type="column" n="L02">證　少陰病得之二三日以上反</ab>
 <ab xml:id="c053L03" type="column" n="L03">變心中煩不得卧者</ab>
-<ab xml:id="c053L04" type="column" n="L04">脉　<hi rend="small">同上稍有力</hi></ab>
+<ab xml:id="c053L04" type="column" n="L04">脉　<hi rend="small">同上稍有勢</hi></ab>
 <ab xml:id="c053L05" type="column" n="L05">治　黄連阿膠湯</ab>
 <ab xml:id="c053L06" type="column" n="L06">方　黄連<hi rend="small">四｜分</hi>黄芩<hi rend="small">二｜分</hi>勺藥<hi rend="small">二｜分</hi></ab>
 <ab xml:id="c053L07" type="column" n="L07">皮膠<hi rend="small">三｜分</hi>雞子黄<hi rend="small">一｜枚</hi></ab>
@@ -1208,8 +1208,8 @@
 <ab xml:id="c054L03" type="column" n="L03">痛自下利者</ab>
 <ab xml:id="c054L04" type="column" n="L04">脉　沉緊</ab>
 <ab xml:id="c054L05" type="column" n="L05">治　眞武湯</ab>
-<ab xml:id="c054L06" type="column" n="L06">方　茯苓<hi rend="small">三｜分</hi>勺藥<hi rend="small">三｜分</hi>白术<hi rend="small">二｜分</hi></ab>
-<ab xml:id="c054L07" type="column" n="L07">生薑<hi rend="small">三｜分</hi>附子<hi rend="small">四｜炮</hi><hi rend="small">分</hi></ab>
+<ab xml:id="c054L06" type="column" n="L06">方　茯苓<hi rend="small">三｜分</hi>勺藥<hi rend="small">三｜分</hi>白木<hi rend="small">二｜分</hi></ab>
+<ab xml:id="c054L07" type="column" n="L07">生薑<hi rend="small">三｜分</hi>附子<hi rend="small">四分｜炮</hi></ab>
 <ab xml:id="c054L08" type="column" n="L08">右五味以水三合煎取一合</ab>
 <ab xml:id="c054L09" type="column" n="L09">温服</ab>
 <ab xml:id="c054L10" type="column" n="L10">○按此方温寒制水之劑而</ab>
@@ -1221,12 +1221,12 @@
 <ab xml:id="c055R03" type="column" n="R03">下利者</ab>
 <ab xml:id="c055R04" type="column" n="R04">脉　沉<hi rend="small">遲或緊</hi></ab>
 <ab xml:id="c055R05" type="column" n="R05">治　附子湯</ab>
-<ab xml:id="c055R06" type="column" n="R06">方　附子<hi rend="small">八｜炮</hi><hi rend="small">分</hi>茯苓<hi rend="small">三｜分</hi>人參<hi rend="small">二｜分</hi></ab>
-<ab xml:id="c055R07" type="column" n="R07">白术<hi rend="small">四｜分</hi>勺藥<hi rend="small">三｜分</hi></ab>
+<ab xml:id="c055R06" type="column" n="R06">方　附子<hi rend="small">八分｜炮</hi>茯苓<hi rend="small">三｜分</hi>人參<hi rend="small">二｜分</hi></ab>
+<ab xml:id="c055R07" type="column" n="R07">白木<hi rend="small">四｜分</hi>勺藥<hi rend="small">三｜分</hi></ab>
 <ab xml:id="c055R08" type="column" n="R08">右五味以水三合煎取一合</ab>
 <ab xml:id="c055R09" type="column" n="R09">温服</ab>
 <ab xml:id="c055R10" type="column" n="R10">○本條有灸法從金鑒汪琥</ab>
-<ab xml:id="c055R11" type="column" n="R11">之説則當灸太陽二行<unclear>兩</unclear>關</ab>
+<ab xml:id="c055R11" type="column" n="R11">之説則當灸太陽二行鬲關</ab>
 <ab xml:id="c055R12" type="column" n="R12">及任脉關元俱治虚寒之法</ab>
 <ab xml:id="c055L01" type="column" n="L01">也</ab>
 <ab xml:id="c055L02" type="column" n="L02">○按此方於眞武湯方内增</ab>
@@ -1242,11 +1242,11 @@
 <ab xml:id="c055L12" type="column" n="L12">痰冷氣逆上李珣曰止煩躁</ab>
 <pb n="056" facs="https://kokusho.nijl.ac.jp/biblio/300054888/canvas/55"/>
 <ab xml:id="c056R01" type="column" n="R01">變酸水金張元素曰瀉心肺</ab>
-<ab xml:id="c056R02" type="column" n="R02">脾胃中火邪止渴生津液已</ab>
+<ab xml:id="c056R02" type="column" n="R02">脾胃中火邪止渇生津液己</ab>
 <ab xml:id="c056R03" type="column" n="R03">上爲人參正効矣仲景方中</ab>
 <ab xml:id="c056R04" type="column" n="R04">用人參者凡十六方皆爲虚</ab>
 <ab xml:id="c056R05" type="column" n="R05">邪上衝或水飲上逆者加之</ab>
-<ab xml:id="c056R06" type="column" n="R06">已夫欲救暴脱元氣者朝鮮</ab>
+<ab xml:id="c056R06" type="column" n="R06">己夫欲救暴脱元氣者朝鮮</ab>
 <ab xml:id="c056R07" type="column" n="R07">所産人參而味甘性温者也</ab>
 <ab xml:id="c056R08" type="column" n="R08">代附子用之則可也若合附</ab>
 <ab xml:id="c056R09" type="column" n="R09">子則恐有倒墻之憂醫者察</ab>
@@ -1270,14 +1270,14 @@
 <ab xml:id="c057R02" type="column" n="R02">證　口熱舌乾但欲寐咽痛者</ab>
 <ab xml:id="c057R03" type="column" n="R03">脉　<hi rend="small">微細</hi></ab>
 <ab xml:id="c057R04" type="column" n="R04">治　甘草湯</ab>
-<ab xml:id="c057R05" type="column" n="R05">方　甘草<hi rend="small">二｜炙</hi><hi rend="small">錢</hi></ab>
+<ab xml:id="c057R05" type="column" n="R05">方　甘草<hi rend="small">二錢｜炙</hi></ab>
 <ab xml:id="c057R06" type="column" n="R06">右一味以水三合煎取一合</ab>
 <ab xml:id="c057R07" type="column" n="R07">五勺温服</ab>
 <ab xml:id="c057R08" type="column" n="R08">○按此方和緩之劑而經氣</ab>
 <ab xml:id="c057R09" type="column" n="R09">微虚而受邪之輕者宜用之</ab>
-<ab xml:id="c057R10" type="column" n="R10">若不差者肺氣閉也括梗湯</ab>
+<ab xml:id="c057R10" type="column" n="R10">若不差者肺氣閉也桔梗湯</ab>
 <ab xml:id="c057R11" type="column" n="R11">主之</ab>
-<ab xml:id="c057R12" type="column" n="R12">方　桔梗<hi rend="small">一｜錢</hi>甘草<hi rend="small">二｜炙</hi><hi rend="small">錢</hi></ab>
+<ab xml:id="c057R12" type="column" n="R12">方　桔梗<hi rend="small">一｜錢</hi>甘草<hi rend="small">二錢｜炙</hi></ab>
 <ab xml:id="c057L01" type="column" n="L01">右二味以水三合煎取一合</ab>
 <ab xml:id="c057L02" type="column" n="L02">温服</ab>
 <ab xml:id="c057L03" type="column" n="L03">○按此方開和之劑而肺氣</ab>
@@ -1291,11 +1291,11 @@
 <ab xml:id="c057L11" type="column" n="L11">右二味以苦酒五勺煎令三</ab>
 <ab xml:id="c057L12" type="column" n="L12">沸去滓少少含嚥之</ab>
 <pb n="058" facs="https://kokusho.nijl.ac.jp/biblio/300054888/canvas/57"/>
-<ab xml:id="c058R01" type="column" n="R01">○按此方潤燥救肺之劑而</ab>
+<ab xml:id="c058R01" type="column" n="R01">○按此方潤燥<unclear>救</unclear>肺之劑而</ab>
 <ab xml:id="c058R02" type="column" n="R02">肺燥生淡者宜用之若肺閉</ab>
 <ab xml:id="c058R03" type="column" n="R03">生淡者半夏散及湯主之</ab>
 <ab xml:id="c058R04" type="column" n="R04">方　半夏　桂枝　甘草<hi rend="small">炙</hi></ab>
-<ab xml:id="c058R05" type="column" n="R05">右三味等分各別擣篩已合</ab>
+<ab xml:id="c058R05" type="column" n="R05">右三味等分各別擣篩己合</ab>
 <ab xml:id="c058R06" type="column" n="R06">治之白飲和服方寸匕日三</ab>
 <ab xml:id="c058R07" type="column" n="R07">服若不能散服者以水一合</ab>
 <ab xml:id="c058R08" type="column" n="R08">煎七沸内散兩方寸匕更煎</ab>
@@ -1317,8 +1317,8 @@
 <ab xml:id="c058L12" type="column" n="L12">證　下利六七日欬而嘔渴心煩</ab>
 <pb n="059" facs="https://kokusho.nijl.ac.jp/biblio/300054888/canvas/58"/>
 <ab xml:id="c059R01" type="column" n="R01">不得眠者</ab>
-<ab xml:id="c059R02" type="column" n="R02">脉　<hi rend="small">汪琥曰少陽陽明若見此證｜爲裏實脉必弦大而長此病</hi></ab>
-<ab xml:id="c059R03" type="column" n="R03"><hi rend="small">脉必微細故知其爲少陰之｜病無疑也</hi></ab>
+<ab xml:id="c059R02" type="column" n="R02">脉　<hi rend="small">汪琥曰少陽陽明若見<unclear>此</unclear>證｜為裏實脉必弦大而長此病</hi></ab>
+<ab xml:id="c059R03" type="column" n="R03"><hi rend="small">脉必微細故知其為少陰之｜病無疑也</hi></ab>
 <ab xml:id="c059R04" type="column" n="R04">治　猪苓湯</ab>
 <ab xml:id="c059R05" type="column" n="R05">方　<hi rend="small">見陽明篇</hi></ab>
 <ab xml:id="c059R06" type="column" n="R06">○按此方潤燥利水之劑而</ab>
@@ -1329,7 +1329,7 @@
 <ab xml:id="c059R11" type="column" n="R11">乾者或自利清水色純青心</ab>
 <ab xml:id="c059R12" type="column" n="R12">下必痛口乾燥者或腹脹不</ab>
 <ab xml:id="c059L01" type="column" n="L01">大便者</ab>
-<ab xml:id="c059L02" type="column" n="L02">脉　<hi rend="small">長琥曰與陽明急下三法同｜原異脉</hi></ab>
+<ab xml:id="c059L02" type="column" n="L02">脉　<hi rend="small"><unclear>長珞</unclear>曰與陽明急下三法同｜原異脉</hi></ab>
 <ab xml:id="c059L03" type="column" n="L03">治　大承氣湯</ab>
 <ab xml:id="c059L04" type="column" n="L04">方　<hi rend="small">見陽明篇</hi></ab>
 <ab xml:id="c059L05" type="column" n="L05">○以瀉土之劑而治水藏亦</ab>
@@ -1337,13 +1337,13 @@
 <pb n="060" facs="https://kokusho.nijl.ac.jp/biblio/300054888/canvas/59"/>
 <ab xml:id="c060L01" type="label" n="L01">厥陰治例</ab>
 <ab xml:id="c060L02" type="label" n="L02">陰陽錯雜第一</ab>
-<ab xml:id="c060L03" type="column" n="L03">因　藏寒蛔厥</ab>
-<ab xml:id="c060L04" type="column" n="L04">證　蛔上入膈則煩須臾復止得</ab>
+<ab xml:id="c060L03" type="column" n="L03">因　藏寒蚘厥</ab>
+<ab xml:id="c060L04" type="column" n="L04">證　蚘上入膈則煩須更復止得</ab>
 <ab xml:id="c060L05" type="column" n="L05">食而嘔</ab>
 <ab xml:id="c060L06" type="column" n="L06">脉　<hi rend="small">反洪大</hi></ab>
 <ab xml:id="c060L07" type="column" n="L07">治　烏梅丸<hi rend="small">又主久利</hi></ab>
 <ab xml:id="c060L08" type="column" n="L08">方　烏梅<hi rend="small">三百｜枚</hi>細辛<hi rend="small">六｜錢</hi>乾薑<hi rend="small">十｜錢</hi></ab>
-<ab xml:id="c060L09" type="column" n="L09">黄連<hi rend="small">十六｜錢</hi>當歸<hi rend="small">四｜錢</hi>附子<hi rend="small">六｜炮</hi><hi rend="small">錢</hi></ab>
+<ab xml:id="c060L09" type="column" n="L09">黄連<hi rend="small">十六｜錢</hi>當歸<hi rend="small">四｜錢</hi>附子<hi rend="small">六錢｜炮</hi></ab>
 <ab xml:id="c060L10" type="column" n="L10">椒<hi rend="small">四｜錢</hi>桂枝<hi rend="small">六｜錢</hi>人參<hi rend="small">六｜錢</hi>黄蘗<hi rend="small">六｜錢</hi></ab>
 <ab xml:id="c060L11" type="column" n="L11">右十味異擣篩合治之以苦</ab>
 <ab xml:id="c060L12" type="column" n="L12">酒漬烏梅一宿去核蒸之五</ab>
@@ -1353,8 +1353,8 @@
 <ab xml:id="c061R03" type="column" n="R03">如梧桐子大先食飲服十丸</ab>
 <ab xml:id="c061R04" type="column" n="R04">日三服稍加至二十丸禁生</ab>
 <ab xml:id="c061R05" type="column" n="R05">冷滑物臭食等</ab>
-<ab xml:id="c061R06" type="column" n="R06">○按此方安蛔之劑而藏寒</ab>
-<ab xml:id="c061R07" type="column" n="R07">蛔厥者宜用之</ab>
+<ab xml:id="c061R06" type="column" n="R06">○按此方安蚘之劑而藏寒</ab>
+<ab xml:id="c061R07" type="column" n="R07">蚘厥者宜用之</ab>
 <ab xml:id="c061R08" type="column" n="R08">因　胃寒膈熱</ab>
 <ab xml:id="c061R09" type="column" n="R09">證　食入口即吐者</ab>
 <ab xml:id="c061R10" type="column" n="R10">脉　<hi rend="small">從黄連湯脉例則細數而稍｜有力者也</hi></ab>
@@ -1375,7 +1375,7 @@
 <pb n="062" facs="https://kokusho.nijl.ac.jp/biblio/300054888/canvas/61"/>
 <ab xml:id="c062R01" type="column" n="R01">實拒陰之厥當舍證而從脉</ab>
 <ab xml:id="c062R02" type="column" n="R02">因　燥屎在胃</ab>
-<ab xml:id="c062R03" type="column" n="R03">證　下利譫言者</ab>
+<ab xml:id="c062R03" type="column" n="R03">證　下利讝言者</ab>
 <ab xml:id="c062R04" type="column" n="R04">脉　滑疾</ab>
 <ab xml:id="c062R05" type="column" n="R05">治　小承氣湯</ab>
 <ab xml:id="c062R06" type="column" n="R06">方　<hi rend="small">見陽明篇</hi></ab>
@@ -1406,9 +1406,9 @@
 <ab xml:id="c063R06" type="column" n="R06">脉　乍緊<hi rend="small">程應旄曰緊而不常往｜來中倏忽一見也</hi></ab>
 <ab xml:id="c063R07" type="column" n="R07">治　瓜蒂散</ab>
 <ab xml:id="c063R08" type="column" n="R08">方　<hi rend="small">見太陽篇</hi></ab>
-<ab xml:id="c063R09" type="column" n="R09">○喩昌曰涌戴其邪而出斯</ab>
+<ab xml:id="c063R09" type="column" n="R09">○喻昌曰涌戴其邪而出斯</ab>
 <ab xml:id="c063R10" type="column" n="R10">陽邪仍從陽解耳</ab>
-<ab xml:id="c063R11" type="column" n="R11">因　消渴飲水多</ab>
+<ab xml:id="c063R11" type="column" n="R11">因　消渇飲水多</ab>
 <ab xml:id="c063R12" type="column" n="R12">證　厥而心下悸</ab>
 <ab xml:id="c063L01" type="column" n="L01">脉　<hi rend="small">浮數</hi></ab>
 <ab xml:id="c063L02" type="column" n="L02">治　茯苓甘草湯</ab>
@@ -1421,7 +1421,7 @@
 <ab xml:id="c063L09" type="column" n="L09">證　熱利下重者或下利欲飲水</ab>
 <ab xml:id="c063L10" type="column" n="L10">者</ab>
 <ab xml:id="c063L11" type="column" n="L11">脉　沉弦而數或寸脉反浮數尺</ab>
-<ab xml:id="c063L12" type="column" n="L12">中自澁者</ab>
+<ab xml:id="c063L12" type="column" n="L12">中自濇者</ab>
 <pb n="064" facs="https://kokusho.nijl.ac.jp/biblio/300054888/canvas/63"/>
 <ab xml:id="c064R01" type="column" n="R01">治　白頭翁湯</ab>
 <ab xml:id="c064R02" type="column" n="R02">方　白頭翁<hi rend="small">二｜分</hi>黄蘗<hi rend="small">三｜分</hi>黄連<hi rend="small">三｜分</hi></ab>
@@ -1429,7 +1429,7 @@
 <ab xml:id="c064R04" type="column" n="R04">右四味以水二合五勺煎取</ab>
 <ab xml:id="c064R05" type="column" n="R05">一合温服</ab>
 <ab xml:id="c064R06" type="column" n="R06">○按此方寒凉之劑而因溼</ab>
-<ab xml:id="c064R07" type="column" n="R07">熱消渴便膿血者宜用之</ab>
+<ab xml:id="c064R07" type="column" n="R07">熱消渇便膿血者宜用之</ab>
 <ab xml:id="c064R08" type="column" n="R08">陽退陰勝第三</ab>
 <ab xml:id="c064R09" type="column" n="R09">因　厥陰藏厥之輕者</ab>
 <ab xml:id="c064R10" type="column" n="R10">證　手足厥寒</ab>
@@ -1496,9 +1496,9 @@
 <ab xml:id="c067L01" type="label" n="L01">陰陽易治例</ab>
 <ab xml:id="c067L02" type="column" n="L02">因　陰陽易</ab>
 <ab xml:id="c067L03" type="column" n="L03">證　身體重少氣小腹裏急或引</ab>
-<ab xml:id="c067L04" type="column" n="L04">陰中拘攣熱上衝冐頭重不</ab>
+<ab xml:id="c067L04" type="column" n="L04">陰中拘攣熱上衝<unclear>胷</unclear>頭重不</ab>
 <ab xml:id="c067L05" type="column" n="L05">欲舉眼中生花膝脛拘急者</ab>
-<ab xml:id="c067L06" type="column" n="L06">脉　<hi rend="small">虚數</hi></ab>
+<ab xml:id="c067L06" type="column" n="L06">脉　<hi rend="small"><unclear>虚</unclear>數</hi></ab>
 <ab xml:id="c067L07" type="column" n="L07">治　消礬散</ab>
 <ab xml:id="c067L08" type="column" n="L08">方　消石　礬石<hi rend="small">燒等｜分</hi></ab>
 <ab xml:id="c067L09" type="column" n="L09">右二味爲末以大麥粥汁和</ab>
@@ -1508,30 +1508,30 @@
 <pb n="068" facs="https://kokusho.nijl.ac.jp/biblio/300054888/canvas/67"/>
 <ab xml:id="c068R01" type="column" n="R01">○此方出金匱黄疸門肘后</ab>
 <ab xml:id="c068R02" type="column" n="R02">用此方以治陰陽易爲的確</ab>
-<ab xml:id="c068R03" type="column" n="R03">矣本條燒禈散之一方固係</ab>
+<ab xml:id="c068R03" type="column" n="R03">矣本條燒<unclear>禈</unclear>散之一方固係</ab>
 <ab xml:id="c068R04" type="column" n="R04">奇藥故更之已</ab>
 <ab xml:id="c068R05" type="column" n="R05">○吳昆曰消石礬石者鹹寒</ab>
 <ab xml:id="c068R06" type="column" n="R06">者也鹹能入腎寒能勝熱和</ab>
 <ab xml:id="c068R07" type="column" n="R07">以大麥粥湯者恐二物之損</ab>
 <ab xml:id="c068R08" type="column" n="R08">胃也</ab>
 <ab xml:id="c068R09" type="label" n="R09">差後治例</ab>
-<ab xml:id="c068R10" type="column" n="R10"><unclear>○</unclear>起居勞復有虚煩脉浮數</ab>
+<ab xml:id="c068R10" type="column" n="R10">○起居勞復有虚煩脉浮數</ab>
 <ab xml:id="c068R11" type="column" n="R11">者枳實梔子湯主之</ab>
-<ab xml:id="c068R12" type="column" n="R12">方　枳實<hi rend="small">三｜炙</hi><hi rend="small">分</hi>梔子<hi rend="small">六｜分</hi>豉<hi rend="small">七｜分</hi></ab>
+<ab xml:id="c068R12" type="column" n="R12">方　枳實<hi rend="small">三分｜炙</hi>梔子<hi rend="small">六｜分</hi>豉<hi rend="small">七｜分</hi></ab>
 <ab xml:id="c068L01" type="column" n="L01">右三味以水三合空煎取二</ab>
 <ab xml:id="c068L02" type="column" n="L02">合内枳實梔子煎取一合下</ab>
 <ab xml:id="c068L03" type="column" n="L03">豉更煎五六沸去滓温服覆</ab>
 <ab xml:id="c068L04" type="column" n="L04">令微似汗</ab>
-<ab xml:id="c068L05" type="column" n="L05">○金鑑曰是欲水之熟而趨</ab>
+<ab xml:id="c068L05" type="column" n="L05">○金鑒曰是欲水之熟而趨</ab>
 <ab xml:id="c068L06" type="column" n="L06">下不欲上涌作吐</ab>
 <ab xml:id="c068L07" type="column" n="L07">○又差以後更發熱者小柴</ab>
 <ab xml:id="c068L08" type="column" n="L08">胡湯主之<hi rend="small">方見少陽篇</hi></ab>
 <ab xml:id="c068L09" type="column" n="L09">○又解後虚羸少氣氣逆欲</ab>
 <ab xml:id="c068L10" type="column" n="L10">吐脉虚數者竹葉石膏湯主</ab>
 <ab xml:id="c068L11" type="column" n="L11">之</ab>
-<ab xml:id="c068L12" type="column" n="L12">方　竹葉<hi rend="small">一合｜五厘</hi>石膏<hi rend="small">八｜分</hi>半夏<hi rend="small">四｜分</hi></ab>
+<ab xml:id="c068L12" type="column" n="L12">方　竹葉<hi rend="small">一分｜五厘</hi>石膏<hi rend="small">八｜分</hi>半夏<hi rend="small">四｜分</hi></ab>
 <pb n="069" facs="https://kokusho.nijl.ac.jp/biblio/300054888/canvas/68"/>
-<ab xml:id="c069R01" type="column" n="R01">麥門冬<hi rend="small">八｜分</hi>人參<hi rend="small">一｜分</hi>甘草<hi rend="small">一｜炙</hi><hi rend="small">分</hi></ab>
+<ab xml:id="c069R01" type="column" n="R01">麥門冬<hi rend="small">八｜分</hi>人參<hi rend="small">一｜分</hi>甘草<hi rend="small">一分｜炙</hi></ab>
 <ab xml:id="c069R02" type="column" n="R02">粳米<hi rend="small">四｜分</hi></ab>
 <ab xml:id="c069R03" type="column" n="R03">右七味以水三合煎取二合</ab>
 <ab xml:id="c069R04" type="column" n="R04">去滓内粳米煎取一合去米</ab>
@@ -1539,9 +1539,9 @@
 <ab xml:id="c069R06" type="column" n="R06">○按此方潤燥生津之劑而</ab>
 <ab xml:id="c069R07" type="column" n="R07">表裏枯燥餘熱挾飲犯胃者</ab>
 <ab xml:id="c069R08" type="column" n="R08">宜用之</ab>
-<ab xml:id="c069R09" type="column" n="R09">○食復煩脉沈實者梔子大</ab>
+<ab xml:id="c069R09" type="column" n="R09">○食復煩脉沉實者梔子大</ab>
 <ab xml:id="c069R10" type="column" n="R10">黄湯主之</ab>
-<ab xml:id="c069R11" type="column" n="R11">方　梔子<hi rend="small">六｜分</hi>枳實<hi rend="small">二｜炙</hi><hi rend="small">分</hi>豉<hi rend="small">七｜分</hi></ab>
+<ab xml:id="c069R11" type="column" n="R11">方　梔子<hi rend="small">六｜分</hi>枳實<hi rend="small">二分｜炙</hi>豉<hi rend="small">七｜分</hi></ab>
 <ab xml:id="c069R12" type="column" n="R12">大黄<hi rend="small">一｜分</hi></ab>
 <ab xml:id="c069L01" type="column" n="L01">右四味以水三合空煎取二</ab>
 <ab xml:id="c069L02" type="column" n="L02">合内枳實梔子大黄煎取一</ab>
@@ -1553,7 +1553,7 @@
 <ab xml:id="c069L08" type="column" n="L08">宜準之方名亦從之</ab>
 <ab xml:id="c069L09" type="column" n="L09">○大病差後從腰以下有水</ab>
 <ab xml:id="c069L10" type="column" n="L10">氣渇而小便不利腹中有動</ab>
-<ab xml:id="c069L11" type="column" n="L11">氣脉沈弦者牡蠣澤瀉散主</ab>
+<ab xml:id="c069L11" type="column" n="L11">氣脉沉弦者牡蠣澤瀉散主</ab>
 <ab xml:id="c069L12" type="column" n="L12">之</ab>
 <pb n="070" facs="https://kokusho.nijl.ac.jp/biblio/300054888/canvas/69"/>
 <ab xml:id="c070R01" type="column" n="R01">牡蠣<hi rend="small">熬</hi>澤瀉　蜀漆　海藻</ab>
@@ -1577,10 +1577,10 @@
 <ab xml:id="c070L08" type="column" n="L08">其編簡而用多其言古而義暢</ab>
 <ab xml:id="c070L09" type="column" n="L09">大哉先生之績殆乎肉骨生死</ab>
 <ab xml:id="c070L10" type="column" n="L10">耶雖然此編也先生一時所成</ab>
-<ab xml:id="c070L11" type="column" n="L11">蓋爲二三子談之耳未足以盡</ab>
+<ab xml:id="c070L11" type="column" n="L11">蓋爲二三子設之耳未足以盡</ab>
 <ab xml:id="c070L12" type="column" n="L12">先生者</ab>
 <pb n="071" facs="https://kokusho.nijl.ac.jp/biblio/300054888/canvas/70"/>
 <ab xml:id="c071R01" type="column" n="R01">寛政戊午仲夏</ab>
 <ab xml:id="c071R02" type="column" n="R02">富永源參前　謹跋</ab>
-<ab xml:id="c071R03" type="column" n="R03">門人　遠藤<unclear>折</unclear>校正</ab>
+<ab xml:id="c071R03" type="column" n="R03">門人　遠藤折校正</ab>
 <pb n="072" facs="https://kokusho.nijl.ac.jp/biblio/300054888/canvas/71"/></div></body></text></TEI>

@@ -2,12 +2,13 @@
   "frames": 72,
   "layout_regions": 2085,
   "units": 1513,
-  "marked_groups": 20,
-  "gap_signs": 11,
-  "annotation_rows": 137,
+  "marked_groups": 58,
+  "gap_signs": 3,
+  "annotation_rows": 52,
   "physical_units": 1513,
   "additional_lines": 0,
   "additional_units": {},
   "reading_frames": 69,
-  "reading_units": 1513
+  "reading_units": 1513,
+  "decisions": 449
 }
